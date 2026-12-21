@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+	<VBE_CommunityDoctor.title>Gemeindearzt</VBE_CommunityDoctor.title>
+	<VBE_CommunityDoctor.titleFemale>Gemeindeärztin</VBE_CommunityDoctor.titleFemale>
+	<VBE_CommunityDoctor.titleShort>Arzt</VBE_CommunityDoctor.titleShort>
+	<VBE_CommunityDoctor.titleShortFemale>Ärztin</VBE_CommunityDoctor.titleShortFemale>
+	<VBE_CommunityDoctor.description>[PAWN_nameDef] war für die medizinische Grundversorgung der Gemeinde zuständig und behandelte alles von kleinen Schnittwunden bis zu schweren Krankheiten. [PAWN_pronoun] war {PAWN_gender ? ein Experte : eine Expertin} in medizinischen Verfahren, hatte aber wenig Geduld für Verhandlungen oder den Umgang mit Tieren und konzentrierte sich lieber auf das Wohl [PAWN_possessive]er Patienten.</VBE_CommunityDoctor.description>
+
+	<VBE_RetiredSoldier.title>Soldat im Ruhestand</VBE_RetiredSoldier.title>
+	<VBE_RetiredSoldier.titleFemale>Soldatin im Ruhestand</VBE_RetiredSoldier.titleFemale>
+	<VBE_RetiredSoldier.titleShort>Soldat</VBE_RetiredSoldier.titleShort>
+	<VBE_RetiredSoldier.titleShortFemale>Soldatin</VBE_RetiredSoldier.titleShortFemale>
+	<VBE_RetiredSoldier.description>Nach Jahren im Militärdienst zog sich [PAWN_nameDef] in die Kolonie zurück, auf der Suche nach Frieden. Trotz aller Bemühungen, sich einzufügen, tat [PAWN_pronoun] sich mit gewaltfreien Aufgaben schwer und fand nur in Routine und körperlicher Arbeit Trost. Dank [PAWN_possessive]er Erfahrung war [PAWN_pronoun] in Konflikten eine wertvolle Stütze, doch an das zivile Leben gewöhnte [PAWN_pronoun] sich nie so recht.</VBE_RetiredSoldier.description>
+
+	<VBE_FieldTechnician.title>Außendiensttechniker</VBE_FieldTechnician.title>
+	<VBE_FieldTechnician.titleFemale>Außendiensttechnikerin</VBE_FieldTechnician.titleFemale>
+	<VBE_FieldTechnician.titleShort>Techniker</VBE_FieldTechnician.titleShort>
+	<VBE_FieldTechnician.titleShortFemale>Technikerin</VBE_FieldTechnician.titleShortFemale>
+	<VBE_FieldTechnician.description>[PAWN_nameDef] arbeitete als {PAWN_gender ? Außendiensttechniker : Außendiensttechnikerin} und wartete und reparierte Geräte an abgelegenen Orten. [PAWN_pronoun] war geschickt darin, komplexe technische Probleme zu lösen, zog aber die Gesellschaft von Maschinen der von Menschen vor, weshalb [PAWN_possessive]e sozialen Fähigkeiten unterentwickelt sind.</VBE_FieldTechnician.description>
+
+	<VBE_GardenCurator.title>Gartenkurator</VBE_GardenCurator.title>
+	<VBE_GardenCurator.titleFemale>Gartenkuratorin</VBE_GardenCurator.titleFemale>
+	<VBE_GardenCurator.titleShort>Kurator</VBE_GardenCurator.titleShort>
+	<VBE_GardenCurator.titleShortFemale>Kuratorin</VBE_GardenCurator.titleShortFemale>
+	<VBE_GardenCurator.description>[PAWN_nameDef] leitete einen großen botanischen Garten, spezialisiert auf die Zucht seltener Pflanzen und die Bildung der Öffentlichkeit. [PAWN_possessive] grüner Daumen war unübertroffen, doch für anstrengende Arbeit oder Kämpfe fehlte {PAWN_gender ? ihm : ihr} die körperliche Kraft.</VBE_GardenCurator.description>
+
+	<VBE_SupplyCoordinator.title>Versorgungskoordinator</VBE_SupplyCoordinator.title>
+	<VBE_SupplyCoordinator.titleFemale>Versorgungskoordinatorin</VBE_SupplyCoordinator.titleFemale>
+	<VBE_SupplyCoordinator.titleShort>Koordinator</VBE_SupplyCoordinator.titleShort>
+	<VBE_SupplyCoordinator.titleShortFemale>Koordinatorin</VBE_SupplyCoordinator.titleShortFemale>
+	<VBE_SupplyCoordinator.description>[PAWN_nameDef] war unverzichtbar für die Logistik und die Lieferketten der Kolonie und sorgte für einen reibungslosen Fluss von Waren und Material. [PAWN_pronoun] war hervorragend organisiert, packte aber selten selbst mit an und hielt sich von Pflegeaufgaben und handwerklicher Arbeit fern.</VBE_SupplyCoordinator.description>
+
+	<VBE_ShipsNavigator.title>Schiffsnavigator</VBE_ShipsNavigator.title>
+	<VBE_ShipsNavigator.titleFemale>Schiffsnavigatorin</VBE_ShipsNavigator.titleFemale>
+	<VBE_ShipsNavigator.titleShort>Navigator</VBE_ShipsNavigator.titleShort>
+	<VBE_ShipsNavigator.titleShortFemale>Navigatorin</VBE_ShipsNavigator.titleShortFemale>
+	<VBE_ShipsNavigator.description>[PAWN_nameDef] kartierte als {PAWN_gender ? erster Navigator : erste Navigatorin} an Bord eines Raumschiffs die Sterne. [PAWN_pronoun] hatte ein unheimliches Gespür dafür, die sichersten und schnellsten Routen durch den Kosmos zu finden, tat sich aber mit mechanischen Aufgaben schwer und überließ sie meist anderen.</VBE_ShipsNavigator.description>
+
+	<VBE_EngineRoomTech.title>Maschinenraumtechniker</VBE_EngineRoomTech.title>
+	<VBE_EngineRoomTech.titleFemale>Maschinenraumtechnikerin</VBE_EngineRoomTech.titleFemale>
+	<VBE_EngineRoomTech.titleShort>Techniker</VBE_EngineRoomTech.titleShort>
+	<VBE_EngineRoomTech.titleShortFemale>Technikerin</VBE_EngineRoomTech.titleShortFemale>
+	<VBE_EngineRoomTech.description>Als {PAWN_gender ? Techniker : Technikerin} im Maschinenraum hielt [PAWN_nameDef] das Herz des Raumschiffs am Laufen. Mit dem richtigen Werkzeug konnte [PAWN_pronoun] fast alles reparieren, doch im Umgang mit Menschen fehlte {PAWN_gender ? ihm : ihr} das Feingefühl, und Aufgaben, die eine sanfte Hand erforderten, mied [PAWN_pronoun].</VBE_EngineRoomTech.description>
+
+	<VBE_GalacticMedic.title>galaktischer Sanitäter</VBE_GalacticMedic.title>
+	<VBE_GalacticMedic.titleFemale>galaktische Sanitäterin</VBE_GalacticMedic.titleFemale>
+	<VBE_GalacticMedic.titleShort>Sanitäter</VBE_GalacticMedic.titleShort>
+	<VBE_GalacticMedic.titleShortFemale>Sanitäterin</VBE_GalacticMedic.titleShortFemale>
+	<VBE_GalacticMedic.description>[PAWN_nameDef] diente als {PAWN_gender ? Sanitäter : Sanitäterin} auf einem Raumschiff und behandelte alles von der Raumkrankheit bis zu Verletzungen durch Asteroideneinschläge. [PAWN_possessive] medizinisches Wissen war unübertroffen, doch für Forschung und komplexe Theorien hatte [PAWN_pronoun] keinen Kopf.</VBE_GalacticMedic.description>
+
+	<VBE_CargoHandler.title>Frachtverwalter</VBE_CargoHandler.title>
+	<VBE_CargoHandler.titleFemale>Frachtverwalterin</VBE_CargoHandler.titleFemale>
+	<VBE_CargoHandler.titleShort>Verwalter</VBE_CargoHandler.titleShort>
+	<VBE_CargoHandler.titleShortFemale>Verwalterin</VBE_CargoHandler.titleShortFemale>
+	<VBE_CargoHandler.description>[PAWN_nameDef] war für den Frachtraum eines Raumschiffs verantwortlich und sorgte dafür, dass Vorräte sicher verstaut und der Bestand genau erfasst wurden. [PAWN_pronoun] war körperlich stark und bestens organisiert, hatte aber wenig Geduld für ausführliche Dokumentation oder wissenschaftliche Arbeit.</VBE_CargoHandler.description>
+
+	<VBE_GalleyChef.title>Kombüsenchef</VBE_GalleyChef.title>
+	<VBE_GalleyChef.titleFemale>Kombüsenchefin</VBE_GalleyChef.titleFemale>
+	<VBE_GalleyChef.titleShort>Koch</VBE_GalleyChef.titleShort>
+	<VBE_GalleyChef.titleShortFemale>Köchin</VBE_GalleyChef.titleShortFemale>
+	<VBE_GalleyChef.description>[PAWN_nameDef] führte die Kombüse auf einem mittelgroßen Raumschiff und versorgte die Besatzung mit herzhaften, nahrhaften Mahlzeiten. Kochen in der Schwerelosigkeit brachte ganz eigene Herausforderungen mit sich, doch [PAWN_pronoun] meisterte diese Kunst. Mit der Technik des Schiffs konnte [PAWN_pronoun] sich dagegen nie anfreunden: Pfannen waren {PAWN_gender ? ihm : ihr} lieber als Plasmatriebwerke.</VBE_GalleyChef.description>
+
+	<VBE_ColonyAuditor.title>Koloniebuchprüfer</VBE_ColonyAuditor.title>
+	<VBE_ColonyAuditor.titleFemale>Koloniebuchprüferin</VBE_ColonyAuditor.titleFemale>
+	<VBE_ColonyAuditor.titleShort>Prüfer</VBE_ColonyAuditor.titleShort>
+	<VBE_ColonyAuditor.titleShortFemale>Prüferin</VBE_ColonyAuditor.titleShortFemale>
+	<VBE_ColonyAuditor.description>[PAWN_nameDef] hatte die Finanzen der Kolonie im Griff, sorgte für den effizienten Einsatz der Ressourcen und plante den künftigen Bedarf. [PAWN_pronoun] war hervorragend im Umgang mit Zahlen und bei der Verteilung der Ressourcen unverzichtbar, fand praktische Arbeit aber mühsam und hatte keine Geduld für Pflegeaufgaben.</VBE_ColonyAuditor.description>
+
+	<VBE_CorporateFinancier.title>Konzernfinanzier</VBE_CorporateFinancier.title>
+	<VBE_CorporateFinancier.titleShort>Finanzier</VBE_CorporateFinancier.titleShort>
+	<VBE_CorporateFinancier.description>[PAWN_nameDef] bewegte sich in der komplexen Welt der Unternehmensfinanzierung und verwaltete Investitionen und Finanzstrategien für ein großes raumfahrendes Konglomerat. [PAWN_possessive] scharfer Verstand für Zahlen half allerdings wenig bei den körperlichen Anforderungen des Koloniealltags oder den Feinheiten zwischenmenschlicher Beziehungen.</VBE_CorporateFinancier.description>
+
+	<VBE_StarshipScamp.title>Raumschiff-Lausbub</VBE_StarshipScamp.title>
+	<VBE_StarshipScamp.titleFemale>Raumschiff-Göre</VBE_StarshipScamp.titleFemale>
+	<VBE_StarshipScamp.titleShort>Lausbub</VBE_StarshipScamp.titleShort>
+	<VBE_StarshipScamp.titleShortFemale>Göre</VBE_StarshipScamp.titleShortFemale>
+	<VBE_StarshipScamp.description>[PAWN_nameDef] wurde an Bord des interstellaren Schiffs „Endeavor“ geboren und wuchs zwischen den engen Korridoren und riesigen Frachträumen auf. Durchs Zuschauen bei der Besatzung lernte [PAWN_pronoun], kleine mechanische Probleme zu beheben, doch [PAWN_possessive]e übrige Bildung war bestenfalls lückenhaft und stützte sich auf Bordterminals und alle Datentafeln, die [PAWN_pronoun] in die Finger bekam.</VBE_StarshipScamp.description>
+
+	<VBE_YoungAstronomer.title>junger Astronom</VBE_YoungAstronomer.title>
+	<VBE_YoungAstronomer.titleFemale>junge Astronomin</VBE_YoungAstronomer.titleFemale>
+	<VBE_YoungAstronomer.titleShort>Astronom</VBE_YoungAstronomer.titleShort>
+	<VBE_YoungAstronomer.titleShortFemale>Astronomin</VBE_YoungAstronomer.titleShortFemale>
+	<VBE_YoungAstronomer.description>[PAWN_nameDef] war schon als kleines Kind von den Sternen fasziniert. Das Leben auf einem Raumschiff gab {PAWN_gender ? ihm : ihr} eine einzigartige Sicht auf den Kosmos. [PAWN_pronoun] verbrachte die Nächte damit, Sternkarten zu zeichnen und von fernen Galaxien zu träumen. Diese Besessenheit ließ allerdings wenig Raum für praktische Fähigkeiten oder Freundschaften.</VBE_YoungAstronomer.description>
+
+	<VBE_EngineHelper.title>Maschinenraumhelfer</VBE_EngineHelper.title>
+	<VBE_EngineHelper.titleFemale>Maschinenraumhelferin</VBE_EngineHelper.titleFemale>
+	<VBE_EngineHelper.titleShort>Helfer</VBE_EngineHelper.titleShort>
+	<VBE_EngineHelper.titleShortFemale>Helferin</VBE_EngineHelper.titleShortFemale>
+	<VBE_EngineHelper.description>Schon als Kind war [PAWN_nameDef] vom Maschinenraum des Schiffs besessen. Unter den wachsamen Augen der Ingenieure lernte [PAWN_pronoun], die Triebwerke zu warten und zu reparieren, die ihre Welt am Leben hielten. Dieser frühe Start verschaffte {PAWN_gender ? ihm : ihr} einen ordentlichen Vorsprung in Mechanik, bedeutete aber auch, dass [PAWN_pronoun] oft zu beschäftigt war, um Freunde zu finden oder andere Fächer zu lernen.</VBE_EngineHelper.description>
+
+	<VBE_RefugeeRunner.title>Flüchtlingskind</VBE_RefugeeRunner.title>
+	<VBE_RefugeeRunner.titleShort>Flüchtling</VBE_RefugeeRunner.titleShort>
+	<VBE_RefugeeRunner.description>Die Flucht aus Kriegsgebieten gehörte für [PAWN_nameDef] fest zur Kindheit. [PAWN_pronoun] lernte, sich durch gefährliches Gelände zu bewegen und vor allem [PAWN_possessive]em Instinkt zu vertrauen. Diese erschütternden Erfahrungen schärften [PAWN_possessive]e Überlebensfähigkeiten, ließen aber wenig Raum für Bildung oder gesellschaftliche Umgangsformen.</VBE_RefugeeRunner.description>
+
+	<VBE_WarOrphan.title>Kriegswaise</VBE_WarOrphan.title>
+	<VBE_WarOrphan.titleShort>Waise</VBE_WarOrphan.titleShort>
+	<VBE_WarOrphan.description>Der Krieg nahm [PAWN_nameDef] alles: Familie, Zuhause und Unschuld. In der Zeit danach fand [PAWN_pronoun] Trost zwischen Buchseiten und lernte die Welt aus der sicheren Bibliothek eines Flüchtlingslagers kennen. [PAWN_pronoun] entwickelte einen scharfen Verstand, tat sich aber mit körperlichen Aufgaben und sozialem Umgang schwer.</VBE_WarOrphan.description>
+
+	<VBE_MilitiaRecruit.title>Milizrekrut</VBE_MilitiaRecruit.title>
+	<VBE_MilitiaRecruit.titleFemale>Milizrekrutin</VBE_MilitiaRecruit.titleFemale>
+	<VBE_MilitiaRecruit.titleShort>Rekrut</VBE_MilitiaRecruit.titleShort>
+	<VBE_MilitiaRecruit.titleShortFemale>Rekrutin</VBE_MilitiaRecruit.titleShortFemale>
+	<VBE_MilitiaRecruit.description>In einem von Konflikten zerrissenen Land wurde [PAWN_nameDef] schon in jungen Jahren in eine örtliche Miliz aufgenommen. [PAWN_pronoun] lernte die harte Wirklichkeit des Krieges kennen und wurde geübt im Umgang mit Waffen und Taktik. Doch die Konzentration auf Überleben und Kampf hinterließ Lücken in [PAWN_possessive]er Schulbildung und ein tiefes Misstrauen gegenüber Fremden.</VBE_MilitiaRecruit.description>
+
+	<VBE_JungleScout.title>Dschungelspäher</VBE_JungleScout.title>
+	<VBE_JungleScout.titleFemale>Dschungelspäherin</VBE_JungleScout.titleFemale>
+	<VBE_JungleScout.titleShort>Späher</VBE_JungleScout.titleShort>
+	<VBE_JungleScout.titleShortFemale>Späherin</VBE_JungleScout.titleShortFemale>
+	<VBE_JungleScout.description>[PAWN_nameDef] wurde in einen Stamm hineingeboren, der in den dichten Dschungeln seiner Heimatwelt lebte. Von klein auf lernte [PAWN_pronoun], sich lautlos durchs Unterholz zu bewegen und die unzähligen Pflanzen und Tiere zu erkennen. [PAWN_pronoun] wurde geschickt im Spurenlesen und Sammeln, doch abgeschnitten von moderner Technik weiß [PAWN_pronoun] kaum etwas über die Welt da draußen.</VBE_JungleScout.description>
+
+	<VBE_StorytellersKin.title>Kind des Geschichtenerzählers</VBE_StorytellersKin.title>
+	<VBE_StorytellersKin.titleShort>Erzählerkind</VBE_StorytellersKin.titleShort>
+	<VBE_StorytellersKin.description>Als {PAWN_gender ? Verwandter : Verwandte} des Geschichtenerzählers im Stamm lernte [PAWN_nameDef] die alten Sagen und Legenden auswendig und verstand die Moral und die Lehren jeder Geschichte. Mit [PAWN_possessive]en Worten konnte [PAWN_pronoun] jedes Publikum fesseln, tat sich aber mit praktischen Fähigkeiten wie Jagen und Handwerk schwer und fand mehr Trost in Geschichten als in Werkzeugen.</VBE_StorytellersKin.description>
+
+	<VBE_HerbalKin.title>Kräuterkind</VBE_HerbalKin.title>
+	<VBE_HerbalKin.titleShort>Kräuterkind</VBE_HerbalKin.titleShort>
+	<VBE_HerbalKin.description>[PAWN_nameDef] wurde vom Kräuterheilkundigen des Stammes aufgezogen und lernte die Eigenschaften jeder Pflanze kennen und wie man mit ihnen Leiden heilt. Durch diese frühe Berührung mit der Naturheilkunde wurde [PAWN_pronoun] geschickt in der Heilkunst, konnte sich aber nie mit den gewalttätigeren Seiten des Stammeslebens anfreunden, etwa der Jagd oder der Verteidigung des Stammes.</VBE_HerbalKin.description>
+
+</LanguageData>

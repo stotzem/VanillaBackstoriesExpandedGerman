@@ -1,0 +1,844 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+	<VBE_PirateChef.title>Piratenkoch</VBE_PirateChef.title>
+	<VBE_PirateChef.titleFemale>Piratenköchin</VBE_PirateChef.titleFemale>
+	<VBE_PirateChef.titleShort>Koch</VBE_PirateChef.titleShort>
+	<VBE_PirateChef.titleShortFemale>Köchin</VBE_PirateChef.titleShortFemale>
+	<VBE_PirateChef.description>[PAWN_nameDef] war {PAWN_gender ? der Koch : die Köchin} auf einem Piratenschiff. Zwischen den Mahlzeiten erzählte [PAWN_pronoun] haarsträubende Geschichten, die die Moral der Mannschaft hochhielten. Die Mannschaft war {PAWN_gender ? ihm : ihr} treu ergeben, vielleicht sogar mehr als ihrem Kapitän ...</VBE_PirateChef.description>
+
+	<VBE_GeneModdedBeauty.title>genmodifizierte Schönheit</VBE_GeneModdedBeauty.title>
+	<VBE_GeneModdedBeauty.titleShort>Schönheit</VBE_GeneModdedBeauty.titleShort>
+	<VBE_GeneModdedBeauty.description>[PAWN_nameDef] ist das Ergebnis der fortschrittlichsten Schönheitschirurgie, die [PAWN_possessive]e heimatliche Glitzerwelt zu bieten hatte. [PAWN_pronoun] gab ein unermessliches Vermögen für [PAWN_possessive] Aussehen aus und hatte kaum Zeit, irgendetwas Praktisches zu lernen.</VBE_GeneModdedBeauty.description>
+
+	<VBE_HumanFarm.title>Menschenfarm</VBE_HumanFarm.title>
+	<VBE_HumanFarm.titleShort>Fleisch</VBE_HumanFarm.titleShort>
+	<VBE_HumanFarm.description>[PAWN_nameDef] wurde nur für einen einzigen Zweck erschaffen: um verzehrt zu werden. Herangezogen an einem dürren Gestell aus Hormon- und Wachstumsinjektoren, die an einen mit Nährlösung gefüllten Tank angeschlossen waren, verbrachte [PAWN_pronoun] viele Jahre damit, hinaus ins Labor zu starren, wo Metzger und Wissenschaftler ihrem Alltag nachgingen. Bei einem bizarren Unfall stürzte die Farm ein, und [PAWN_nameDef] konnte entkommen.\nSo erwarb [PAWN_nameDef] ein grundlegendes Verständnis der menschlichen Anatomie, ist aber fürs Leben gezeichnet.</VBE_HumanFarm.description>
+
+	<VBE_Housecarl.title>Huscarl</VBE_Housecarl.title>
+	<VBE_Housecarl.titleShort>Huscarl</VBE_Housecarl.titleShort>
+	<VBE_Housecarl.description>[PAWN_nameDef] war Huscarl eines mächtigen Häuptlings. [PAWN_pronoun] war im Umgang mit allerlei Waffen ausgebildet und trug sie stets bei sich, ob auf dem Schlachtfeld oder abseits davon. Nachdem ein Konflikt mit einem stärkeren Clan [PAWN_possessive]en Häuptling und viele Clanmitglieder das Leben gekostet hatte, zog [PAWN_pronoun] los, um einem neuen Haus [PAWN_possessive]e Klinge zu leihen oder einfach etwas ganz Neues anzufangen.</VBE_Housecarl.description>
+
+	<VBE_FanaticInventor.title>fanatischer Erfinder</VBE_FanaticInventor.title>
+	<VBE_FanaticInventor.titleFemale>fanatische Erfinderin</VBE_FanaticInventor.titleFemale>
+	<VBE_FanaticInventor.titleShort>Erfinder</VBE_FanaticInventor.titleShort>
+	<VBE_FanaticInventor.titleShortFemale>Erfinderin</VBE_FanaticInventor.titleShortFemale>
+	<VBE_FanaticInventor.description>Die Liebe von [PAWN_nameDef] zu Maschinen und Technik ist geradezu fanatisch. In [PAWN_possessive]er heimatlichen Urbwelt baute [PAWN_pronoun] illegale Drohnen, Waffen und Maschinen und hatte dabei oft die Polizei auf den Fersen. Für [PAWN_nameDef] ist die Natur nichts weiter als eine Rohstoffquelle, aus der man etwas Nützliches machen kann.</VBE_FanaticInventor.description>
+
+	<VBE_CaveinSurvivor.title>Einsturzüberlebender</VBE_CaveinSurvivor.title>
+	<VBE_CaveinSurvivor.titleFemale>Einsturzüberlebende</VBE_CaveinSurvivor.titleFemale>
+	<VBE_CaveinSurvivor.titleShort>Überlebender</VBE_CaveinSurvivor.titleShort>
+	<VBE_CaveinSurvivor.titleShortFemale>Überlebende</VBE_CaveinSurvivor.titleShortFemale>
+	<VBE_CaveinSurvivor.description>Nachdem [PAWN_possessive] Clan vernichtet worden war, geriet [PAWN_nameDef] in Knechtschaft und wurde schon bald in die Minen geschickt, um nach Edelmetallen zu graben. Weil sich [PAWN_possessive]e Häscher weder um Sicherheit noch um [PAWN_possessive] Leben scherten, stürzte die Mine ein, und [PAWN_nameDef] überlebte als {PAWN_gender ? einziger : einzige}. Um nie wieder dorthin zurückzumüssen, wurde [PAWN_pronoun] {PAWN_gender ? ein geschickter Handwerker : eine geschickte Handwerkerin} und konnte gewalttätig werden, wenn man [PAWN_objective] in Richtung der Minen drängte.</VBE_CaveinSurvivor.description>
+
+	<VBE_IndustrialGunsmith.title>industrieller Büchsenmacher</VBE_IndustrialGunsmith.title>
+	<VBE_IndustrialGunsmith.titleFemale>industrielle Büchsenmacherin</VBE_IndustrialGunsmith.titleFemale>
+	<VBE_IndustrialGunsmith.titleShort>Büchsenmacher</VBE_IndustrialGunsmith.titleShort>
+	<VBE_IndustrialGunsmith.titleShortFemale>Büchsenmacherin</VBE_IndustrialGunsmith.titleShortFemale>
+	<VBE_IndustrialGunsmith.description>[PAWN_nameDef] verbrachte die meisten Tage damit, an [PAWN_possessive]em Bearbeitungstisch akribisch Schusswaffen zu fertigen. Viele Stunden stand [PAWN_pronoun] am Schießstand, um [PAWN_possessive]e neuen Entwürfe zu erproben. Die viele Zeit mit Schusswaffen hat [PAWN_objective] im Nahkampf allerdings ziemlich ungeschickt gemacht.</VBE_IndustrialGunsmith.description>
+
+	<VBE_SlaveTrader.title>Sklavenhändler</VBE_SlaveTrader.title>
+	<VBE_SlaveTrader.titleFemale>Sklavenhändlerin</VBE_SlaveTrader.titleFemale>
+	<VBE_SlaveTrader.titleShort>Sklavenhändler</VBE_SlaveTrader.titleShort>
+	<VBE_SlaveTrader.titleShortFemale>Sklavenhändlerin</VBE_SlaveTrader.titleShortFemale>
+	<VBE_SlaveTrader.description>[PAWN_nameDef] erkannte, dass Körper warm mehr Gewinn bringen als kalt, und bestand darauf, dass [PAWN_possessive] Clan bei Überfällen so viele Gefangene wie möglich machte, mit Netzen, Bolas und allem anderen, was man Fliehenden hinterherwerfen konnte. Nach den Kämpfen zog [PAWN_pronoun] umher und verkaufte [PAWN_possessive]e Ware in verschiedenen Königreichen. Weil ständig Leibeigene um [PAWN_objective] waren, ist [PAWN_nameDef] sogenannte „Sklavenarbeit“ zuwider, und [PAWN_pronoun] ist allgemein weniger mitfühlend.</VBE_SlaveTrader.description>
+
+	<VBE_ModelCitizen.title>Musterbürger</VBE_ModelCitizen.title>
+	<VBE_ModelCitizen.titleFemale>Musterbürgerin</VBE_ModelCitizen.titleFemale>
+	<VBE_ModelCitizen.titleShort>Bürger</VBE_ModelCitizen.titleShort>
+	<VBE_ModelCitizen.titleShortFemale>Bürgerin</VBE_ModelCitizen.titleShortFemale>
+	<VBE_ModelCitizen.description>[PAWN_nameDef] führte ein kriminelles, sehr gewalttätiges Leben, bis [PAWN_pronoun] gefasst wurde. Statt hingerichtet oder ins Gefängnis gesteckt zu werden, musste [PAWN_pronoun] sich einer experimentellen psychologischen Behandlung unterziehen, die [PAWN_objective] wieder zu einem guten Mitglied der Gesellschaft machen sollte. Methoden und Moral des Programms waren fragwürdig, das Ergebnis aber eindeutig: [PAWN_pronoun] ist jetzt {PAWN_gender ? ein Musterbürger : eine Musterbürgerin}.</VBE_ModelCitizen.description>
+
+	<VBE_MidworldNomad.title>Mittwelt-Nomade</VBE_MidworldNomad.title>
+	<VBE_MidworldNomad.titleFemale>Mittwelt-Nomadin</VBE_MidworldNomad.titleFemale>
+	<VBE_MidworldNomad.titleShort>Nomadenkind</VBE_MidworldNomad.titleShort>
+	<VBE_MidworldNomad.description>[PAWN_nameDef] verbrachte [PAWN_possessive]e jungen Jahre auf einer Mittwelt und studierte dort allerlei moderne und historische Fächer, darunter Landwirtschaft, Ingenieurwesen und Politik. Als [PAWN_possessive]e Transportkapsel auf einer mittelalterlichen Welt abstürzte, wurde [PAWN_nameDef] als {PAWN_gender ? ein von den Göttern gesandter Held : eine von den Göttern gesandte Heldin} gefeiert. In den folgenden Jahren führte [PAWN_pronoun] etliche kulturelle, technische und gesellschaftliche Reformen ein, die das Leben auf dieser Welt drastisch verbessern sollten.</VBE_MidworldNomad.description>
+
+	<VBE_DogWalker.title>Hundesitter</VBE_DogWalker.title>
+	<VBE_DogWalker.titleFemale>Hundesitterin</VBE_DogWalker.titleFemale>
+	<VBE_DogWalker.titleShort>Hundesitter</VBE_DogWalker.titleShort>
+	<VBE_DogWalker.titleShortFemale>Hundesitterin</VBE_DogWalker.titleShortFemale>
+	<VBE_DogWalker.description>[PAWN_nameDef] ist so gern mit Tieren zusammen, dass [PAWN_pronoun] sich im örtlichen Tierheim freiwillig meldete, um mit den Hunden Gassi zu gehen. Das ging so lange, bis [PAWN_pronoun] merkte, wie lukrativ das Geschäft sein konnte. Also baute [PAWN_nameDef] die Sache aus und wurde {PAWN_gender ? hauptberuflicher Hundesitter : hauptberufliche Hundesitterin} mit Dutzenden von Kunden.</VBE_DogWalker.description>
+
+	<VBE_StarfighterMaintainer.title>Sternenjäger-Wart</VBE_StarfighterMaintainer.title>
+	<VBE_StarfighterMaintainer.titleFemale>Sternenjäger-Wartin</VBE_StarfighterMaintainer.titleFemale>
+	<VBE_StarfighterMaintainer.titleShort>Mechaniker</VBE_StarfighterMaintainer.titleShort>
+	<VBE_StarfighterMaintainer.titleShortFemale>Mechanikerin</VBE_StarfighterMaintainer.titleShortFemale>
+	<VBE_StarfighterMaintainer.description>[PAWN_nameDef] diente in Feldzügen quer durch [PAWN_possessive] Heimatsystem auf Trägerschiffen und hielt die Sternenjäger und Transporter kampfbereit. [PAWN_pronoun] weiß so ziemlich alles, was man über die Wartung von Raumschiffen wissen kann, aber weil [PAWN_pronoun] sich stets buchstabengetreu an die Reparaturhandbücher hielt, hat [PAWN_possessive] Querdenken gelitten.</VBE_StarfighterMaintainer.description>
+
+	<VBE_Watchman.title>Turmwächter</VBE_Watchman.title>
+	<VBE_Watchman.titleFemale>Turmwächterin</VBE_Watchman.titleFemale>
+	<VBE_Watchman.titleShort>Wächter</VBE_Watchman.titleShort>
+	<VBE_Watchman.titleShortFemale>Wächterin</VBE_Watchman.titleShortFemale>
+	<VBE_Watchman.description>Da [PAWN_nameDef] nicht gerade {PAWN_gender ? der stärkste Kämpfer : die stärkste Kämpferin} war, wurde [PAWN_pronoun] zum Dienst auf dem Wachturm eingeteilt. Das Kommen und Gehen am Stadttor zu beobachten war so langweilig, dass [PAWN_pronoun] anfing, in [PAWN_possessive]em hölzernen Turm zu kochen. Eines Tages stieß [PAWN_pronoun] versehentlich den Kessel um, und überall flogen glühende Kohlen herum. Der Turm fing sofort Feuer und brannte nieder. [PAWN_pronoun] überlebte, ist aber in der Nähe von Feuer seitdem nicht mehr {PAWN_gender ? derselbe : dieselbe}.</VBE_Watchman.description>
+
+	<VBE_FashionDesigner.title>Modedesigner</VBE_FashionDesigner.title>
+	<VBE_FashionDesigner.titleFemale>Modedesignerin</VBE_FashionDesigner.titleFemale>
+	<VBE_FashionDesigner.titleShort>Schneider</VBE_FashionDesigner.titleShort>
+	<VBE_FashionDesigner.titleShortFemale>Schneiderin</VBE_FashionDesigner.titleShortFemale>
+	<VBE_FashionDesigner.description>[PAWN_nameDef] sagte immer, die Welt sei noch nicht bereit für [PAWN_possessive]e Kreationen, aber fabelhaft wollte [PAWN_pronoun] trotzdem sein. Mit [PAWN_possessive]er treuen Nähmaschine zog [PAWN_nameDef] von Laufsteg zu Laufsteg, um sich einen Namen zu machen.</VBE_FashionDesigner.description>
+
+	<VBE_AimlessDilettante.title>zielloser Dilettant</VBE_AimlessDilettante.title>
+	<VBE_AimlessDilettante.titleFemale>ziellose Dilettantin</VBE_AimlessDilettante.titleFemale>
+	<VBE_AimlessDilettante.titleShort>Dilettant</VBE_AimlessDilettante.titleShort>
+	<VBE_AimlessDilettante.titleShortFemale>Dilettantin</VBE_AimlessDilettante.titleShortFemale>
+	<VBE_AimlessDilettante.description>[PAWN_nameDef] wurde in Wohlstand hineingeboren, wusste aber nie so recht, was [PAWN_pronoun] mit [PAWN_possessive]em Leben anfangen sollte. Trotz fähiger Privatlehrer für alles vom Fechten bis zum Gartenbau tat [PAWN_pronoun] sich nirgends wirklich hervor.</VBE_AimlessDilettante.description>
+
+	<VBE_CannibalisticSurgeon.title>kannibalischer Chirurg</VBE_CannibalisticSurgeon.title>
+	<VBE_CannibalisticSurgeon.titleFemale>kannibalische Chirurgin</VBE_CannibalisticSurgeon.titleFemale>
+	<VBE_CannibalisticSurgeon.titleShort>Chirurg</VBE_CannibalisticSurgeon.titleShort>
+	<VBE_CannibalisticSurgeon.titleShortFemale>Chirurgin</VBE_CannibalisticSurgeon.titleShortFemale>
+	<VBE_CannibalisticSurgeon.description>[PAWN_nameDef] war {PAWN_gender ? Chirurg : Chirurgin} an einer angesehenen Klinik, bis herauskam, dass [PAWN_pronoun] sich bei Verstorbenen gern „kulinarische Freiheiten“ herausnahm. Um den Ruf der Klinik nicht durch einen öffentlichen Skandal zu beschädigen, bot man {PAWN_gender ? ihm : ihr} als „Ruhestandspaket“ einen One-Way-Flug zu einer fernen Randwelt an.</VBE_CannibalisticSurgeon.description>
+
+	<VBE_LoneTraveller.title>einsamer Reisender</VBE_LoneTraveller.title>
+	<VBE_LoneTraveller.titleFemale>einsame Reisende</VBE_LoneTraveller.titleFemale>
+	<VBE_LoneTraveller.titleShort>Reisender</VBE_LoneTraveller.titleShort>
+	<VBE_LoneTraveller.titleShortFemale>Reisende</VBE_LoneTraveller.titleShortFemale>
+	<VBE_LoneTraveller.description>[PAWN_nameDef] widmete [PAWN_possessive] Leben dem Reisen kreuz und quer über die Welt, ohne bestimmtes Ziel oder Grund. Im Laufe der Zeit kamen und gingen viele Weggefährten, und unterwegs lernte [PAWN_pronoun] die unterschiedlichsten Dinge. Bei so einem Leben gewöhnte sich [PAWN_nameDef] daran, ohne großen Komfort auszukommen.</VBE_LoneTraveller.description>
+
+	<VBE_TroupeChild.title>Gauklerkind</VBE_TroupeChild.title>
+	<VBE_TroupeChild.titleShort>Gauklerkind</VBE_TroupeChild.titleShort>
+	<VBE_TroupeChild.description>[PAWN_nameDef] wurde in eine fahrende Gauklerfamilie hineingeboren, fand aber nie Gefallen an dem Handwerk. Stattdessen hielt [PAWN_pronoun] sich mit Gelegenheitsarbeiten über Wasser und zog den Kopf ein, und darin war [PAWN_pronoun] richtig gut. Weil die Familie ständig unterwegs war, fand [PAWN_pronoun] allerdings kaum Freunde.</VBE_TroupeChild.description>
+
+	<VBE_LivingCure.title>lebendes Heilmittel</VBE_LivingCure.title>
+	<VBE_LivingCure.titleShort>Heilmittel</VBE_LivingCure.titleShort>
+	<VBE_LivingCure.description>Als [PAWN_nameDef] nach der Geburt untersucht wurde, stellten die Ärzte fest, dass [PAWN_pronoun] durch eine extrem seltene Mutation gegen zahlreiche Krankheiten immun war und dass sich mit [PAWN_possessive]em Blut viele Leiden behandeln ließen, die bis dahin als unheilbar galten. Deshalb musste [PAWN_nameDef] als lebendes Heilmittel im Krankenhaus bleiben und durfte es nie verlassen.</VBE_LivingCure.description>
+
+	<VBE_Cannonfodder.title>Kanonenfutter</VBE_Cannonfodder.title>
+	<VBE_Cannonfodder.titleShort>Kanonenfutter</VBE_Cannonfodder.titleShort>
+	<VBE_Cannonfodder.description>Als [PAWN_nameDef] erwachsen wurde, hatte [PAWN_pronoun] weder Chancen noch Beziehungen zu einflussreichen Leuten. Weil [PAWN_pronoun] wusste, dass das Militär [PAWN_possessive]e einzige Chance war, meldete [PAWN_pronoun] sich und trat in den untersten Rängen der Armee an.</VBE_Cannonfodder.description>
+
+	<VBE_CyberDilettante.title>Cyber-Dilettant</VBE_CyberDilettante.title>
+	<VBE_CyberDilettante.titleFemale>Cyber-Dilettantin</VBE_CyberDilettante.titleFemale>
+	<VBE_CyberDilettante.titleShort>Technikfan</VBE_CyberDilettante.titleShort>
+	<VBE_CyberDilettante.description>[PAWN_nameDef] ist verliebt in Software und den Cyberspace, in die Möglichkeit, Menschen über riesige Entfernungen zu verbinden und ihre Fähigkeiten mit der flinken Präzision maschineller Berechnung zu erweitern. [PAWN_pronoun] wollte schon immer {PAWN_gender ? Programmierer : Programmiererin} werden und steckt voller Ideen, die [PAWN_pronoun] liebend gern umsetzen würde ... wenn [PAWN_pronoun] nur programmieren könnte. Leider liegen [PAWN_possessive]e Talente woanders.</VBE_CyberDilettante.description>
+
+	<VBE_TombMaker.title>Grabbauer</VBE_TombMaker.title>
+	<VBE_TombMaker.titleFemale>Grabbauerin</VBE_TombMaker.titleFemale>
+	<VBE_TombMaker.titleShort>Grabbauer</VBE_TombMaker.titleShort>
+	<VBE_TombMaker.titleShortFemale>Grabbauerin</VBE_TombMaker.titleShortFemale>
+	<VBE_TombMaker.description>Als [PAWN_nameDef] noch jung war, fegte eine tödliche Seuche durch [PAWN_possessive]e Siedlung und raffte vier von fünf Menschen dahin. Alt genug, um eine Schaufel zu halten, hob [PAWN_pronoun] Gräber für viele Menschen aus, die [PAWN_pronoun] kannte und liebte, doch ein Begräbnis allein schien {PAWN_gender ? ihm : ihr} nicht genug, um sie zu ehren. Über die Jahre kehrte [PAWN_pronoun] immer wieder zurück und errichtete nach und nach verzierte Grabmäler für die Toten.</VBE_TombMaker.description>
+
+	<VBE_GeneticReincarnation.title>genetische Wiedergeburt</VBE_GeneticReincarnation.title>
+	<VBE_GeneticReincarnation.titleShort>Wiedergeburt</VBE_GeneticReincarnation.titleShort>
+	<VBE_GeneticReincarnation.description>[PAWN_nameDef] wurde im Tank als genetischer Klon eines antiken Philosophen und Tyrannen herangezüchtet. Von klein auf als Star der kulturellen Wiederbelebung gefeiert, wurde [PAWN_pronoun] zugleich verhätschelt und eingeengt, denn alle verlangten, dass [PAWN_pronoun] sich genau so verhielt wie in [PAWN_possessive]em früheren Leben.</VBE_GeneticReincarnation.description>
+
+	<VBE_DrillOperator.title>Bohrarbeiter</VBE_DrillOperator.title>
+	<VBE_DrillOperator.titleFemale>Bohrarbeiterin</VBE_DrillOperator.titleFemale>
+	<VBE_DrillOperator.titleShort>Bohrer</VBE_DrillOperator.titleShort>
+	<VBE_DrillOperator.titleShortFemale>Bohrerin</VBE_DrillOperator.titleShortFemale>
+	<VBE_DrillOperator.description>[PAWN_nameDef] arbeitete bei einem Bergbauprojekt, das bis tief in die Planetenkruste bohrte und furchtbar schiefging. [PAWN_nameDef] gehörte zu den wenigen Überlebenden und verklagte gemeinsam mit den anderen die Bergbaugesellschaft, weil diese die Entdeckung eines Insektoidenbefalls vertuscht hatte, um höhere Gewinne einzustreichen. Als die Gesellschaft anfing, die Überlebenden zum Schweigen zu bringen, versteckte sich [PAWN_pronoun] sicherheitshalber als {PAWN_gender ? blinder Passagier : blinde Passagierin} auf einem Raumschiff.</VBE_DrillOperator.description>
+
+	<VBE_WalkerEngineer.title>Läufer-Ingenieur</VBE_WalkerEngineer.title>
+	<VBE_WalkerEngineer.titleFemale>Läufer-Ingenieurin</VBE_WalkerEngineer.titleFemale>
+	<VBE_WalkerEngineer.titleShort>Ingenieur</VBE_WalkerEngineer.titleShort>
+	<VBE_WalkerEngineer.titleShortFemale>Ingenieurin</VBE_WalkerEngineer.titleShortFemale>
+	<VBE_WalkerEngineer.description>Immer auf der Suche nach einer Herausforderung arbeitete [PAWN_nameDef] an verschiedenen Militärfahrzeugen, darunter die furchterregenden Kriegsläufer. Es war eine harte, schweißtreibende Arbeit, bei der man leicht Gliedmaßen verlieren konnte, doch [PAWN_nameDef] gewöhnte sich schnell an die zermürbenden Schichten. Das kostete [PAWN_objective] allerdings [PAWN_possessive]e Kreativität und ließ kaum Zeit für andere Hobbys.</VBE_WalkerEngineer.description>
+
+	<VBE_Freak.title>Missgestalt</VBE_Freak.title>
+	<VBE_Freak.titleShort>Missgestalt</VBE_Freak.titleShort>
+	<VBE_Freak.description>[PAWN_nameDef] kam schwer missgebildet zur Welt. [PAWN_pronoun] wurde an einen Weltraumzirkus verkauft und reiste von Welt zu Welt. Dort bezahlten die Leute dafür, [PAWN_objective] bei allerlei Vorführungen anzustarren. Als die Truppe eines Tages zu einer nahen Raumstation unterwegs war, gelang [PAWN_nameDef] die Flucht.</VBE_Freak.description>
+
+	<VBE_Propagandist.title>Propagandist</VBE_Propagandist.title>
+	<VBE_Propagandist.titleFemale>Propagandistin</VBE_Propagandist.titleFemale>
+	<VBE_Propagandist.titleShort>Propagandist</VBE_Propagandist.titleShort>
+	<VBE_Propagandist.titleShortFemale>Propagandistin</VBE_Propagandist.titleShortFemale>
+	<VBE_Propagandist.description>[PAWN_nameDef] bekam eine Stelle als {PAWN_gender ? Reporter : Reporterin}, merkte aber irgendwann, dass [PAWN_possessive]e Artikel vor der Veröffentlichung oft bearbeitet wurden, wobei vieles wegfiel oder komplett umgeschrieben wurde. Als [PAWN_pronoun] die Chefetage darauf ansprach, hieß es, [PAWN_pronoun] müsse sich zwischen Wahrheit und Erfolg entscheiden ... [PAWN_pronoun] entschied sich für Letzteres. Früher raubte {PAWN_gender ? ihm : ihr} das den Schlaf, aber Geld ist Geld und Ruhm ist Ruhm.</VBE_Propagandist.description>
+
+	<VBE_LighthouseKeeper.title>Leuchtturmwärter</VBE_LighthouseKeeper.title>
+	<VBE_LighthouseKeeper.titleFemale>Leuchtturmwärterin</VBE_LighthouseKeeper.titleFemale>
+	<VBE_LighthouseKeeper.titleShort>Wärter</VBE_LighthouseKeeper.titleShort>
+	<VBE_LighthouseKeeper.titleShortFemale>Wärterin</VBE_LighthouseKeeper.titleShortFemale>
+	<VBE_LighthouseKeeper.description>[PAWN_nameDef] ist ein Einzelgänger und hat einen Großteil [PAWN_possessive]es Lebens damit verbracht, die (größtenteils) automatisierten Leuchtturm-Raumstationen zu betreuen. Diese stillen Posten versorgten Schiffe aus vielen Epochen mit Navigationsdaten und galten bei denen, die dort Dienst taten, oft als Strafe. [PAWN_nameDef] sieht das anders: Die Stille tat {PAWN_gender ? ihm : ihr} und [PAWN_possessive]er Kunst wunderbar gut.</VBE_LighthouseKeeper.description>
+
+	<VBE_AtomicBombardier.title>Atombombenschütze</VBE_AtomicBombardier.title>
+	<VBE_AtomicBombardier.titleFemale>Atombombenschützin</VBE_AtomicBombardier.titleFemale>
+	<VBE_AtomicBombardier.titleShort>Bombenschütze</VBE_AtomicBombardier.titleShort>
+	<VBE_AtomicBombardier.titleShortFemale>Bombenschützin</VBE_AtomicBombardier.titleShortFemale>
+	<VBE_AtomicBombardier.description>[PAWN_nameDef] war dafür zuständig, Atombomben über feindlichem Gebiet auszurichten und abzuwerfen. In [PAWN_possessive]en Dienstjahren wurde [PAWN_possessive] Zielen sehr präzise und [PAWN_possessive] Geist gegenüber dem Tod abgestumpft.</VBE_AtomicBombardier.description>
+
+	<VBE_BureaucraticProgrammer.title>Behördenprogrammierer</VBE_BureaucraticProgrammer.title>
+	<VBE_BureaucraticProgrammer.titleFemale>Behördenprogrammiererin</VBE_BureaucraticProgrammer.titleFemale>
+	<VBE_BureaucraticProgrammer.titleShort>Bürokrat</VBE_BureaucraticProgrammer.titleShort>
+	<VBE_BureaucraticProgrammer.titleShortFemale>Bürokratin</VBE_BureaucraticProgrammer.titleShortFemale>
+	<VBE_BureaucraticProgrammer.description>[PAWN_nameDef] verbrachte [PAWN_possessive] Erwachsenenleben damit, Programme zu schreiben, die Daten aus Behördenformularen auslesen, um damit automatisch andere Formulare auszufüllen. Da andere Bürokraten die Ergebnisse [PAWN_possessive]er Programme gesetzlich nachprüfen mussten, war die Arbeitsersparnis natürlich bestenfalls gering. [PAWN_pronoun] hat zu viel Zeit am Schreibtisch verbracht, um bei körperlicher Arbeit von großem Nutzen zu sein.</VBE_BureaucraticProgrammer.description>
+
+	<VBE_Barber.title>Friseur</VBE_Barber.title>
+	<VBE_Barber.titleFemale>Friseurin</VBE_Barber.titleFemale>
+	<VBE_Barber.titleShort>Friseur</VBE_Barber.titleShort>
+	<VBE_Barber.titleShortFemale>Friseurin</VBE_Barber.titleShortFemale>
+	<VBE_Barber.description>[PAWN_nameDef] arbeitete als {PAWN_gender ? Friseur : Friseurin}, schnitt und stylte Haare. [PAWN_pronoun] versteht etwas von Scheren und kann mit [PAWN_possessive]en Kunden mühelos Gespräche am Laufen halten.</VBE_Barber.description>
+
+	<VBE_AddictedGamer.title>süchtiger Gamer</VBE_AddictedGamer.title>
+	<VBE_AddictedGamer.titleFemale>süchtige Gamerin</VBE_AddictedGamer.titleFemale>
+	<VBE_AddictedGamer.titleShort>Gamer</VBE_AddictedGamer.titleShort>
+	<VBE_AddictedGamer.titleShortFemale>Gamerin</VBE_AddictedGamer.titleShortFemale>
+	<VBE_AddictedGamer.description>[PAWN_nameDef] ist videospielsüchtig und zockt oft bis in die frühen Morgenstunden. [PAWN_pronoun] erfüllt jedes Klischee, vom unordentlichen Zimmer bis zur sozialen Unbeholfenheit, aber immerhin hat [PAWN_pronoun] dabei ein paar Dinge übers Herstellen und den Bergbau gelernt.</VBE_AddictedGamer.description>
+
+	<VBE_VatgrownColonist.title>Tankkolonist</VBE_VatgrownColonist.title>
+	<VBE_VatgrownColonist.titleFemale>Tankkolonistin</VBE_VatgrownColonist.titleFemale>
+	<VBE_VatgrownColonist.titleShort>Kolonist</VBE_VatgrownColonist.titleShort>
+	<VBE_VatgrownColonist.titleShortFemale>Kolonistin</VBE_VatgrownColonist.titleShortFemale>
+	<VBE_VatgrownColonist.description>[PAWN_nameDef] wurde auf [PAWN_possessive]er Glitzerwelt als entbehrlicher Körper in einem Labor herangezüchtet. [PAWN_pronoun] wuchs mit den anderen Standardkindern auf, die nur das Leben unter ihren wissenschaftlichen Betreuern kannten.</VBE_VatgrownColonist.description>
+
+	<VBE_StructuralEngineer.title>Bauingenieur</VBE_StructuralEngineer.title>
+	<VBE_StructuralEngineer.titleFemale>Bauingenieurin</VBE_StructuralEngineer.titleFemale>
+	<VBE_StructuralEngineer.titleShort>Ingenieur</VBE_StructuralEngineer.titleShort>
+	<VBE_StructuralEngineer.titleShortFemale>Ingenieurin</VBE_StructuralEngineer.titleShortFemale>
+	<VBE_StructuralEngineer.description>Nach einigen Jahren Ingenieurstudium entwirft [PAWN_nameDef] heute Gebäude, Brücken und andere Bauwerke. [PAWN_pronoun] versteht genau, wie jeder Teil eines Projekts gebaut wird. Einen Großteil [PAWN_possessive]er Zeit verbringt [PAWN_pronoun] mit Absprachen mit Architekten, Bauunternehmern und anderen Ingenieuren.</VBE_StructuralEngineer.description>
+
+	<VBE_WretchedChild.title>verstoßenes Kind</VBE_WretchedChild.title>
+	<VBE_WretchedChild.titleShort>Verstoßener</VBE_WretchedChild.titleShort>
+	<VBE_WretchedChild.titleShortFemale>Verstoßene</VBE_WretchedChild.titleShortFemale>
+	<VBE_WretchedChild.description>Als Kind wurde [PAWN_nameDef] von den Gleichaltrigen ausgestoßen. Andere wurden {PAWN_gender ? ihm : ihr} gleichgültig, und [PAWN_pronoun] konzentrierte sich darauf, mit dem zu überleben, was [PAWN_pronoun] in der Nähe [PAWN_possessive]es Zuhauses fand.</VBE_WretchedChild.description>
+
+	<VBE_ForcedPrimitivist.title>Zwangsprimitivist</VBE_ForcedPrimitivist.title>
+	<VBE_ForcedPrimitivist.titleFemale>Zwangsprimitivistin</VBE_ForcedPrimitivist.titleFemale>
+	<VBE_ForcedPrimitivist.titleShort>Primitivist</VBE_ForcedPrimitivist.titleShort>
+	<VBE_ForcedPrimitivist.titleShortFemale>Primitivistin</VBE_ForcedPrimitivist.titleShortFemale>
+	<VBE_ForcedPrimitivist.description>[PAWN_nameDef] gehörte nicht immer zu den Stämmen. Nachdem [PAWN_pronoun] eine ganze Ernte ruiniert hatte, wurde [PAWN_pronoun] aus [PAWN_possessive]er örtlichen Siedlergemeinschaft verbannt und musste jahrelang unter freiem Himmel leben, nur mit primitiven Werkzeugen als Hilfe. Dadurch wurde [PAWN_pronoun] zu {PAWN_gender ? einem Allrounder : einer Allrounderin}, verlor aber jedes Vertrauen in Menschen.</VBE_ForcedPrimitivist.description>
+
+	<VBE_GiftedBurnout.title>ausgebranntes Wunderkind</VBE_GiftedBurnout.title>
+	<VBE_GiftedBurnout.titleShort>Wunderkind</VBE_GiftedBurnout.titleShort>
+	<VBE_GiftedBurnout.description>Schon früh wurde [PAWN_nameDef] als Genie gefeiert. Die ständigen Tests, das Training und das Lob der Erwachsenen taten gut, doch der ständige Druck, die Erwartungen und schließlich das Scheitern verschlimmerten eine lange Liste psychischer Störungen, die in [PAWN_nameDef] geschlummert hatten. [PAWN_pronoun] beherrscht noch immer, was [PAWN_pronoun] gelernt hat, aber es zu nutzen wird {PAWN_gender ? ihm : ihr} [PAWN_possessive] Leben lang schwerfallen.</VBE_GiftedBurnout.description>
+
+	<VBE_ForgottenChild.title>vergessenes Kind</VBE_ForgottenChild.title>
+	<VBE_ForgottenChild.titleShort>Verschollen</VBE_ForgottenChild.titleShort>
+	<VBE_ForgottenChild.description>Als [PAWN_nameDef] klein war, entdeckte [PAWN_pronoun] im Antiquitätenladen [PAWN_possessive]es Großvaters eine geheime Tür. Neugierig, was dahinter liegen mochte, ging [PAWN_pronoun] hindurch und erzählt seither von einem Land voller endloser Abenteuer. Ob das stimmt, lässt sich nicht sagen, aber da [PAWN_nameDef] fast hundert Jahre später noch als Kind vergessen in einer Kryptoschlafkapsel gefunden wurde, scheint nichts unmöglich.</VBE_ForgottenChild.description>
+
+	<VBE_Demoscener.title>Demoszener</VBE_Demoscener.title>
+	<VBE_Demoscener.titleFemale>Demoszenerin</VBE_Demoscener.titleFemale>
+	<VBE_Demoscener.titleShort>Demoszener</VBE_Demoscener.titleShort>
+	<VBE_Demoscener.titleShortFemale>Demoszenerin</VBE_Demoscener.titleShortFemale>
+	<VBE_Demoscener.description>[PAWN_nameDef] hat sich schon immer für Computer und Programmierung interessiert, vor allem für Computer, die so alt sind, dass die Grenze zwischen Programmieren und Ingenieurskunst verschwimmt. [PAWN_nameDef] ist in eine Szene geraten, die mit diesen uralten Maschinen Kunst erschafft und dabei alles aus den primitiven Programmiermöglichkeiten herausholt.</VBE_Demoscener.description>
+
+	<VBE_IndustrialTinkerer.title>industrieller Tüftler</VBE_IndustrialTinkerer.title>
+	<VBE_IndustrialTinkerer.titleFemale>industrielle Tüftlerin</VBE_IndustrialTinkerer.titleFemale>
+	<VBE_IndustrialTinkerer.titleShort>Tüftler</VBE_IndustrialTinkerer.titleShort>
+	<VBE_IndustrialTinkerer.titleShortFemale>Tüftlerin</VBE_IndustrialTinkerer.titleShortFemale>
+	<VBE_IndustrialTinkerer.description>Seit [PAWN_nameDef] [PAWN_possessive]e Leidenschaft dafür entdeckt hat, wie Dinge funktionieren, ist [PAWN_pronoun] dem Tüfteln, Bauen und Programmieren verfallen. Inspiriert von der Natur und den Maschinen, die [PAWN_pronoun] auseinandernahm, baute [PAWN_nameDef] viele nützliche mechanische und elektrische Apparate, die [PAWN_possessive]en Alltag erleichterten. Beim Erkunden und Erforschen der Natur lernte [PAWN_pronoun] auch das Nötigste übers Überleben und ein wenig über Heilkunde. Weil [PAWN_pronoun] ständig in Gedanken versunken ist, ist [PAWN_nameDef] nicht sehr gesellig und immer angespannt.</VBE_IndustrialTinkerer.description>
+
+	<VBE_InformationSponge.title>Wissensschwamm</VBE_InformationSponge.title>
+	<VBE_InformationSponge.titleShort>Schwamm</VBE_InformationSponge.titleShort>
+	<VBE_InformationSponge.description>[PAWN_nameDef] wuchs mit einem Durst nach Wissen auf, ob in Naturwissenschaft, Geschichte oder Philosophie. [PAWN_pronoun] streifte oft durch die Wildnis und lernte so viel wie möglich von der Natur und den Ruinen, die [PAWN_pronoun] dort fand. Als [PAWN_pronoun] jünger war, hörten {PAWN_gender ? ihm : ihr} viele zu, nur um zu sehen, was [PAWN_pronoun] sagen würde, doch je tiefer [PAWN_possessive] Wissen wurde, desto weniger konnten die anderen folgen, und sie hörten auf zuzuhören. Mit der Zeit zog [PAWN_pronoun] sich immer mehr zurück und fand vor allem in [PAWN_possessive]er Arbeit Trost.</VBE_InformationSponge.description>
+
+	<VBE_ReincarnatedSoul.title>wiedergeborene Seele</VBE_ReincarnatedSoul.title>
+	<VBE_ReincarnatedSoul.titleShort>Wiedergeboren</VBE_ReincarnatedSoul.titleShort>
+	<VBE_ReincarnatedSoul.description>[PAWN_nameDef] glaubt, einst {PAWN_gender ? ein frommer Diener : eine fromme Dienerin} einer längst vergessenen Religion gewesen zu sein. Nun wiedergeboren, um nach eigenem Willen zu leben, scheint [PAWN_nameDef] trotz [PAWN_possessive]es jungen Alters ein unnatürliches Geschick beim Kochen und im Kunsthandwerk zu besitzen.</VBE_ReincarnatedSoul.description>
+
+	<VBE_LightingAssistant.title>Beleuchtungsassistent</VBE_LightingAssistant.title>
+	<VBE_LightingAssistant.titleFemale>Beleuchtungsassistentin</VBE_LightingAssistant.titleFemale>
+	<VBE_LightingAssistant.titleShort>Beleuchter</VBE_LightingAssistant.titleShort>
+	<VBE_LightingAssistant.titleShortFemale>Beleuchterin</VBE_LightingAssistant.titleShortFemale>
+	<VBE_LightingAssistant.description>[PAWN_nameDef] half bei der Hintergrundbeleuchtung für Filme und Shows. Völlig unbemerkt hinter den Kulissen tätig, wurde [PAWN_pronoun] von den Vorgesetzten nie gewürdigt und arbeitete einfach noch härter, bis endlich jemand [PAWN_possessive] Talent bemerken würde. Das viele Herumbasteln an elektrischen Geräten verschaffte [PAWN_nameDef] ein beachtliches Wissen über die Fertigung.</VBE_LightingAssistant.description>
+
+	<VBE_SiloManager.title>Silo-Manager</VBE_SiloManager.title>
+	<VBE_SiloManager.titleFemale>Silo-Managerin</VBE_SiloManager.titleFemale>
+	<VBE_SiloManager.titleShort>Manager</VBE_SiloManager.titleShort>
+	<VBE_SiloManager.titleShortFemale>Managerin</VBE_SiloManager.titleShortFemale>
+	<VBE_SiloManager.description>Urbwelten sind voll von gewaltigen Rohstoffsilos, einen halben Kilometer hoch und mehrere Kilometer breit, in denen Tausende kaum bezahlter Arbeiter wie kleine Ameisen Material durch die riesigen Anlagen schleppen. [PAWN_nameDef] leitete eines dieser Silos und musste dafür nicht einmal vom Schreibtisch aufstehen.</VBE_SiloManager.description>
+
+	<VBE_Pushover.title>Schwächling</VBE_Pushover.title>
+	<VBE_Pushover.titleShort>Schwächling</VBE_Pushover.titleShort>
+	<VBE_Pushover.description>[PAWN_nameDef] war ein Schwächling und ein ausgemachter Außenseiter. Weil [PAWN_pronoun] ständig gemobbt wurde, entwickelte [PAWN_pronoun] eine Abneigung gegen andere Menschen. Die vielen Nächte, in denen [PAWN_pronoun] die Hausaufgaben anderer erledigen musste, brachten aber hervorragende Prüfungsergebnisse.</VBE_Pushover.description>
+
+	<VBE_Commenter.title>Kommentarschreiber</VBE_Commenter.title>
+	<VBE_Commenter.titleFemale>Kommentarschreiberin</VBE_Commenter.titleFemale>
+	<VBE_Commenter.titleShort>Kommentierer</VBE_Commenter.titleShort>
+	<VBE_Commenter.titleShortFemale>Kommentiererin</VBE_Commenter.titleShortFemale>
+	<VBE_Commenter.description>[PAWN_nameDef] tat im Leben absolut nichts anderes, als schamlos über die Arbeit erfolgreicherer Leute herzuziehen. In Internetforen fand [PAWN_pronoun] Gleichgesinnte, mit denen [PAWN_pronoun] gemeinsam herumnörgelte, ohne irgendetwas zur Gesellschaft der Glitzerwelt beizutragen. Mit einem Synonymwörterbuch konnte [PAWN_nameDef] allerdings ziemlich gut umgehen.</VBE_Commenter.description>
+
+	<VBE_ResearchScientist.title>Forschungswissenschaftler</VBE_ResearchScientist.title>
+	<VBE_ResearchScientist.titleFemale>Forschungswissenschaftlerin</VBE_ResearchScientist.titleFemale>
+	<VBE_ResearchScientist.titleShort>Forscher</VBE_ResearchScientist.titleShort>
+	<VBE_ResearchScientist.titleShortFemale>Forscherin</VBE_ResearchScientist.titleShortFemale>
+	<VBE_ResearchScientist.description>[PAWN_nameDef] ist {PAWN_gender ? Wissenschaftler und Analytiker : Wissenschaftlerin und Analytikerin} an einem renommierten Forschungsinstitut einer Glitzerwelt. [PAWN_possessive]e Studien und Experimente haben {PAWN_gender ? ihm : ihr} vielleicht keinen großen Ruhm eingebracht, aber [PAWN_pronoun] hat auf [PAWN_possessive]e Weise zu den größeren Durchbrüchen des Unternehmens beigetragen. Die Arbeit fraß meist den Großteil [PAWN_possessive]er Freizeit, weshalb es {PAWN_gender ? ihm : ihr} an der emotionalen Intelligenz eines durchschnittlichen Bürgers etwas mangelt.</VBE_ResearchScientist.description>
+
+	<VBE_UrbworldWarStudent.title>Urbwelt-Kriegsstudent</VBE_UrbworldWarStudent.title>
+	<VBE_UrbworldWarStudent.titleFemale>Urbwelt-Kriegsstudentin</VBE_UrbworldWarStudent.titleFemale>
+	<VBE_UrbworldWarStudent.titleShort>Student</VBE_UrbworldWarStudent.titleShort>
+	<VBE_UrbworldWarStudent.titleShortFemale>Studentin</VBE_UrbworldWarStudent.titleShortFemale>
+	<VBE_UrbworldWarStudent.description>[PAWN_nameDef] wuchs in recht behaglichen Verhältnissen auf einer unruhigen Urbwelt auf. Auf einem Planeten, der ständig in Konflikte verstrickt war, widmete [PAWN_pronoun] einen Großteil [PAWN_possessive]er Kindheit dem Studium. So entwickelte [PAWN_nameDef] ein tiefes Verständnis für Kriegsmaschinen und eine Leidenschaft für sie.</VBE_UrbworldWarStudent.description>
+
+	<VBE_AnomalousCreatureResearcher.title>Anomalie-Kreaturenforscher</VBE_AnomalousCreatureResearcher.title>
+	<VBE_AnomalousCreatureResearcher.titleFemale>Anomalie-Kreaturenforscherin</VBE_AnomalousCreatureResearcher.titleFemale>
+	<VBE_AnomalousCreatureResearcher.titleShort>Forscher</VBE_AnomalousCreatureResearcher.titleShort>
+	<VBE_AnomalousCreatureResearcher.titleShortFemale>Forscherin</VBE_AnomalousCreatureResearcher.titleShortFemale>
+	<VBE_AnomalousCreatureResearcher.description>[PAWN_nameDef] gehörte einer geheimen Organisation an, die sich der Einfangung und Erforschung „anomaler“ Phänomene verschrieben hatte, und arbeitete dort in der Abteilung für anomale Kreaturen. Nach einem Eindämmungsbruch zu viel war [PAWN_nameDef] traumatisiert und verließ die Organisation.</VBE_AnomalousCreatureResearcher.description>
+
+	<VBE_FringeShitposter.title>Nischen-Shitposter</VBE_FringeShitposter.title>
+	<VBE_FringeShitposter.titleFemale>Nischen-Shitposterin</VBE_FringeShitposter.titleFemale>
+	<VBE_FringeShitposter.titleShort>Shitposter</VBE_FringeShitposter.titleShort>
+	<VBE_FringeShitposter.titleShortFemale>Shitposterin</VBE_FringeShitposter.titleShortFemale>
+	<VBE_FringeShitposter.description>Als junger Mensch begann sich [PAWN_nameDef] für abseitige Internetforen zu interessieren. Besessen von der tiefgründigen Kultur und den verschachtelten Insiderwitzen, ließ [PAWN_nameDef] sich davon völlig vereinnahmen. Jetzt, am Rand, stellt [PAWN_nameDef] fest, dass [PAWN_pronoun] aufs Überleben nicht vorbereitet ist, und kann sich kaum verständigen, ohne uralten, vergessenen Slang oder vielschichtige Memes einzustreuen. Immerhin hat [PAWN_pronoun] ein bisschen vagen, veralteten Militärjargon aufgeschnappt ...</VBE_FringeShitposter.description>
+
+	<VBE_Rudie.title>Rude Boy</VBE_Rudie.title>
+	<VBE_Rudie.titleFemale>Rude Girl</VBE_Rudie.titleFemale>
+	<VBE_Rudie.titleShort>Rudie</VBE_Rudie.titleShort>
+	<VBE_Rudie.description>[PAWN_nameDef] wuchs auf einer Industriewelt auf und erlebte, wie die Welt um [PAWN_objective] herum rasant von Konzernen übernommen und gentrifiziert wurde. Als [PAWN_possessive]e Stadt bedroht war, schloss [PAWN_pronoun] sich einer Jugendgang an, die die Pläne der Konzerne sabotierte und die Kultur zurück auf die Straße brachte. Nach dem verdächtigen „Unfalltod“ des Konzernchefs hängte [PAWN_nameDef] Skates und Spraydose an den Nagel und suchte sich ein sichereres Leben.</VBE_Rudie.description>
+
+	<VBE_ShipSalvager.title>Schiffsverwerter</VBE_ShipSalvager.title>
+	<VBE_ShipSalvager.titleFemale>Schiffsverwerterin</VBE_ShipSalvager.titleFemale>
+	<VBE_ShipSalvager.titleShort>Verwerter</VBE_ShipSalvager.titleShort>
+	<VBE_ShipSalvager.titleShortFemale>Verwerterin</VBE_ShipSalvager.titleShortFemale>
+	<VBE_ShipSalvager.description>Schnell, gerissen und dreckig: So lebt [PAWN_nameDef]. Um zu überleben, ließ [PAWN_pronoun] sich auf das gefährliche Geschäft des Abwrackens von Schiffen ein. [PAWN_possessive]e Erfahrung wuchs, und [PAWN_pronoun] wurde richtig gut darin, Schiffe zu zerlegen, doch das Risiko blieb hoch: Fast jeder Auftrag endete beinahe tödlich.</VBE_ShipSalvager.description>
+
+	<VBE_CivilRightsActivist.title>Bürgerrechtsaktivist</VBE_CivilRightsActivist.title>
+	<VBE_CivilRightsActivist.titleFemale>Bürgerrechtsaktivistin</VBE_CivilRightsActivist.titleFemale>
+	<VBE_CivilRightsActivist.titleShort>Aktivist</VBE_CivilRightsActivist.titleShort>
+	<VBE_CivilRightsActivist.titleShortFemale>Aktivistin</VBE_CivilRightsActivist.titleShortFemale>
+	<VBE_CivilRightsActivist.description>Kurz nachdem [PAWN_nameDef] für das Studium das Elternhaus verlassen hatte, wurden {PAWN_gender ? ihm : ihr} die vielen gesellschaftlichen Ungerechtigkeiten bewusst, und [PAWN_pronoun] wollte etwas zum Besseren verändern. In den Semesterferien organisierte [PAWN_pronoun] Kundgebungen vor Verwaltungsgebäuden und entwarf Schilder und Parolen.</VBE_CivilRightsActivist.description>
+
+	<VBE_UrbworldRioter.title>Urbwelt-Randalierer</VBE_UrbworldRioter.title>
+	<VBE_UrbworldRioter.titleFemale>Urbwelt-Randaliererin</VBE_UrbworldRioter.titleFemale>
+	<VBE_UrbworldRioter.titleShort>Randalierer</VBE_UrbworldRioter.titleShort>
+	<VBE_UrbworldRioter.titleShortFemale>Randaliererin</VBE_UrbworldRioter.titleShortFemale>
+	<VBE_UrbworldRioter.description>Wenn friedlicher Protest nicht reichte, um die Gesellschaft zu verändern, legte [PAWN_nameDef] [PAWN_possessive]e selbst gebaute Ausrüstung an und trug den Kampf gegen die Obrigkeit auf die Straßen der Stadt. Gegenüber den Mächtigen klar im Nachteil, musste [PAWN_nameDef] sich Waffen und Schutzausrüstung selbst basteln und [PAWN_possessive]e Wunden selbst versorgen.</VBE_UrbworldRioter.description>
+
+	<VBE_Mariner.title>Seefahrer</VBE_Mariner.title>
+	<VBE_Mariner.titleFemale>Seefahrerin</VBE_Mariner.titleFemale>
+	<VBE_Mariner.titleShort>Seefahrer</VBE_Mariner.titleShort>
+	<VBE_Mariner.titleShortFemale>Seefahrerin</VBE_Mariner.titleShortFemale>
+	<VBE_Mariner.description>[PAWN_nameDef] verbrachte den Großteil [PAWN_possessive]es Lebens auf einem Schiff auf hoher See und brachte Fracht von Hafen zu Hafen. [PAWN_pronoun] wusste genau, wie man ein Schiff in Schuss hält, verbrachte aber selten viel Zeit abseits eines Schiffs oder außerhalb eines Hafens.</VBE_Mariner.description>
+
+	<VBE_HumanSupremacist.title>Menschen-Suprematist</VBE_HumanSupremacist.title>
+	<VBE_HumanSupremacist.titleFemale>Menschen-Suprematistin</VBE_HumanSupremacist.titleFemale>
+	<VBE_HumanSupremacist.titleShort>Suprematist</VBE_HumanSupremacist.titleShort>
+	<VBE_HumanSupremacist.titleShortFemale>Suprematistin</VBE_HumanSupremacist.titleShortFemale>
+	<VBE_HumanSupremacist.description>[PAWN_nameDef] ist {PAWN_gender ? ein glühender Gegner : eine glühende Gegnerin} von Genmodifikation und der Erschaffung von Xenomenschen. [PAWN_pronoun] glaubt, dass unveränderte Basismenschen ihnen an Geist und Seele überlegen sind. So voreingenommen [PAWN_pronoun] auch ist, [PAWN_possessive]e Argumente waren gut einstudiert und wurden mit Autorität vorgetragen.</VBE_HumanSupremacist.description>
+
+	<VBE_FoodCritic.title>Gastrokritiker</VBE_FoodCritic.title>
+	<VBE_FoodCritic.titleFemale>Gastrokritikerin</VBE_FoodCritic.titleFemale>
+	<VBE_FoodCritic.titleShort>Kritiker</VBE_FoodCritic.titleShort>
+	<VBE_FoodCritic.titleShortFemale>Kritikerin</VBE_FoodCritic.titleShortFemale>
+	<VBE_FoodCritic.description>Als Kind eines angesehenen Spitzenkochs nutzte [PAWN_nameDef] den berühmten Familiennamen, um als {PAWN_gender ? Kritiker : Kritikerin} der Küche [PAWN_possessive]es Heimatsystems Karriere zu machen. Viele Restaurants und Köche fürchteten [PAWN_objective], andere rissen sich um das Gütesiegel von [PAWN_nameDef].</VBE_FoodCritic.description>
+
+	<VBE_PreservationistRuler.title>bewahrender Herrscher</VBE_PreservationistRuler.title>
+	<VBE_PreservationistRuler.titleFemale>bewahrende Herrscherin</VBE_PreservationistRuler.titleFemale>
+	<VBE_PreservationistRuler.titleShort>Bewahrer</VBE_PreservationistRuler.titleShort>
+	<VBE_PreservationistRuler.titleShortFemale>Bewahrerin</VBE_PreservationistRuler.titleShortFemale>
+	<VBE_PreservationistRuler.description>[PAWN_nameDef] herrschte über eine einst blühende Zivilisation, die ein Zeugnis für die Künste und die menschliche Kreativität war. Leider erbte [PAWN_pronoun] die Fehde [PAWN_possessive]er Familie mit einer rivalisierenden Dynastie, die damit endete, dass [PAWN_possessive]e Heimatwelt zu Glas verbrannt wurde. Statt weiterzuziehen, ließ [PAWN_pronoun] ein riesiges Netz aus Orbitalhabitaten und Verteidigungsanlagen errichten, um die Kultur und Geschichte [PAWN_possessive]er nunmehr verglasten Welt zu bewahren.</VBE_PreservationistRuler.description>
+
+	<VBE_MarineworldResearcher.title>Meereswelt-Forscher</VBE_MarineworldResearcher.title>
+	<VBE_MarineworldResearcher.titleFemale>Meereswelt-Forscherin</VBE_MarineworldResearcher.titleFemale>
+	<VBE_MarineworldResearcher.titleShort>Meeresforscher</VBE_MarineworldResearcher.titleShort>
+	<VBE_MarineworldResearcher.titleShortFemale>Meeresforscherin</VBE_MarineworldResearcher.titleShortFemale>
+	<VBE_MarineworldResearcher.description>[PAWN_nameDef] sah in den Ozeanen ungenutztes Potenzial, um Kolonien wie Städte zu ernähren, und ließ sich auf einer Welt nieder, die fast vollständig von Wasser bedeckt war. [PAWN_nameDef] kannte sich bestens mit Algen und Wasserlebewesen aus, nahm sich aber selten Zeit, sich mit Kollegen auszutauschen oder andere Fähigkeiten zu üben.</VBE_MarineworldResearcher.description>
+
+	<VBE_Informant.title>Informant</VBE_Informant.title>
+	<VBE_Informant.titleFemale>Informantin</VBE_Informant.titleFemale>
+	<VBE_Informant.titleShort>Informant</VBE_Informant.titleShort>
+	<VBE_Informant.titleShortFemale>Informantin</VBE_Informant.titleShortFemale>
+	<VBE_Informant.description>[PAWN_nameDef] gehörte einst einer großen kriminellen Organisation an, wurde aber gefasst und arbeitete danach als {PAWN_gender ? Informant : Informantin} für die Strafverfolgung einer Glitzerwelt. Als Teil des Deals sollte [PAWN_pronoun] einen neuen Namen und eine neue Identität bekommen und auf eine äußere Welt gebracht werden.</VBE_Informant.description>
+
+	<VBE_EldestCaretaker.title>ältestes Kind</VBE_EldestCaretaker.title>
+	<VBE_EldestCaretaker.titleShort>Aufpasser</VBE_EldestCaretaker.titleShort>
+	<VBE_EldestCaretaker.titleShortFemale>Aufpasserin</VBE_EldestCaretaker.titleShortFemale>
+	<VBE_EldestCaretaker.description>Als ältestes Kind musste [PAWN_nameDef] auf die jüngeren Geschwister aufpassen. Während die Erwachsenen arbeiteten, gewöhnte sich [PAWN_pronoun] daran, das Sagen zu haben, hatte aber als Kind kaum Gelegenheit, selbst etwas zu entdecken.</VBE_EldestCaretaker.description>
+
+	<VBE_Oracle.title>Orakel</VBE_Oracle.title>
+	<VBE_Oracle.titleShort>Orakel</VBE_Oracle.titleShort>
+	<VBE_Oracle.description>[PAWN_nameDef] war nicht wie alle anderen, und das wussten alle. Die seltsamen Visionen, Ausbrüche und das exzentrische Verhalten sorgten dafür, dass die anderen [PAWN_nameDef] stets auf Abstand hielten. Man hätte [PAWN_objective] längst verstoßen, hätten sich [PAWN_possessive]e Visionen nicht so oft bewahrheitet.</VBE_Oracle.description>
+
+	<VBE_Apprentice.title>Lehrling</VBE_Apprentice.title>
+	<VBE_Apprentice.titleShort>Lehrling</VBE_Apprentice.titleShort>
+	<VBE_Apprentice.description>Sobald [PAWN_pronoun] alt genug war, ging [PAWN_nameDef] bei großen Meistern in die Lehre und lernte alles von der Pike auf. [PAWN_pronoun] verließ Familie und Heimat, um einer Leidenschaft und einem Handwerk nachzugehen. Die Arbeit war zermürbend, aber es war es wert, um [PAWN_possessive]en eigenen Weg zu gehen.</VBE_Apprentice.description>
+
+	<VBE_MedievalPage.title>Mittelalter-Page</VBE_MedievalPage.title>
+	<VBE_MedievalPage.titleFemale>Mittelalter-Hofdame</VBE_MedievalPage.titleFemale>
+	<VBE_MedievalPage.titleShort>Page</VBE_MedievalPage.titleShort>
+	<VBE_MedievalPage.titleShortFemale>Hofdame</VBE_MedievalPage.titleShortFemale>
+	<VBE_MedievalPage.description>[PAWN_nameDef] diente einem großen Herrn oder einer großen Dame und hatte ihnen Treue geschworen. Das bedeutete vor allem viel Schleppen, Putzen und Beschäftigungstherapie, doch unter der „Obhut“ des Adels gab es auch viel zu lernen.</VBE_MedievalPage.description>
+
+	<VBE_Translator.title>Übersetzer</VBE_Translator.title>
+	<VBE_Translator.titleFemale>Übersetzerin</VBE_Translator.titleFemale>
+	<VBE_Translator.titleShort>Übersetzer</VBE_Translator.titleShort>
+	<VBE_Translator.titleShortFemale>Übersetzerin</VBE_Translator.titleShortFemale>
+	<VBE_Translator.description>[PAWN_nameDef] liebte schon immer Fremdsprachen. [PAWN_pronoun] arbeitete von zu Hause aus als {PAWN_gender ? freier Übersetzer : freie Übersetzerin}. Das ließ {PAWN_gender ? ihm : ihr} genug Zeit, [PAWN_possessive] Wissen auf verschiedenen Gebieten zu erweitern und sich um [PAWN_possessive]en Garten zu kümmern. Allerdings verbrachte [PAWN_pronoun] oft wochenlang ohne menschlichen Kontakt und fühlt sich bis heute in Gegenwart Fremder unwohl.</VBE_Translator.description>
+
+	<VBE_Maid.title>Hausdiener</VBE_Maid.title>
+	<VBE_Maid.titleFemale>Dienstmädchen</VBE_Maid.titleFemale>
+	<VBE_Maid.titleShort>Diener</VBE_Maid.titleShort>
+	<VBE_Maid.titleShortFemale>Zofe</VBE_Maid.titleShortFemale>
+	<VBE_Maid.description>Ordentlich und adrett, das ist das Motto von [PAWN_nameDef]. [PAWN_pronoun] bekommt viel von der schmuddeligen Seite der Welt mit und räumt auf die eine oder andere Weise hinter ihr auf. Doch [PAWN_pronoun] weiß genau, wann [PAWN_pronoun] [PAWN_possessive] Handwerk einsetzen muss, denn [PAWN_possessive]e Fähigkeiten gehen weit über bloßes Putzen hinaus.</VBE_Maid.description>
+
+	<VBE_AbandonedColonist.title>zurückgelassener Kolonist</VBE_AbandonedColonist.title>
+	<VBE_AbandonedColonist.titleFemale>zurückgelassene Kolonistin</VBE_AbandonedColonist.titleFemale>
+	<VBE_AbandonedColonist.titleShort>Kolonist</VBE_AbandonedColonist.titleShort>
+	<VBE_AbandonedColonist.titleShortFemale>Kolonistin</VBE_AbandonedColonist.titleShortFemale>
+	<VBE_AbandonedColonist.description>[PAWN_nameDef] wurde für ein Kolonisierungsprogramm auf einer fernen Randwelt ausgewählt. Als [PAWN_possessive] Schiff auseinanderbrach, gehörte [PAWN_nameDef] nicht zu den wenigen Auserwählten, denen ein Platz in einer Rettungskapsel vergönnt war. Doch wie durch ein Wunder überlebte [PAWN_pronoun] und schwor, diejenigen zu finden, die [PAWN_objective] zurückgelassen hatten.</VBE_AbandonedColonist.description>
+
+	<VBE_CorporateSpy.title>Industriespion</VBE_CorporateSpy.title>
+	<VBE_CorporateSpy.titleFemale>Industriespionin</VBE_CorporateSpy.titleFemale>
+	<VBE_CorporateSpy.titleShort>Spion</VBE_CorporateSpy.titleShort>
+	<VBE_CorporateSpy.titleShortFemale>Spionin</VBE_CorporateSpy.titleShortFemale>
+	<VBE_CorporateSpy.description>[PAWN_nameDef] betrieb früher Industriespionage für einen großen Konzern. Für einen Auftrag musste [PAWN_pronoun] sich einer Geschlechtsangleichung unterziehen, um den Chef eines Konkurrenzkonzerns zu verführen. [PAWN_nameDef] konnte den Auftrag nur erfüllen, weil [PAWN_pronoun] sich in [PAWN_possessive]em neuen Geschlecht wohler fühlte als im alten. Das gab {PAWN_gender ? ihm : ihr} eine einzigartige Perspektive, und [PAWN_pronoun] begann, Menschen zu beraten, die sich von den Erwartungen anderer überfordert fühlen.</VBE_CorporateSpy.description>
+
+	<VBE_Bullleaper.title>Stierspringer</VBE_Bullleaper.title>
+	<VBE_Bullleaper.titleFemale>Stierspringerin</VBE_Bullleaper.titleFemale>
+	<VBE_Bullleaper.titleShort>Akrobat</VBE_Bullleaper.titleShort>
+	<VBE_Bullleaper.titleShortFemale>Akrobatin</VBE_Bullleaper.titleShortFemale>
+	<VBE_Bullleaper.description>[PAWN_nameDef] ist {PAWN_gender ? Tänzer und Akrobat : Tänzerin und Akrobatin}. Zur Unterhaltung des Publikums tanzte [PAWN_pronoun] um angreifende Stiere herum und sprang über ihren Rücken. Alle Stierspringer müssen sehr wendig sein, doch was [PAWN_objective] besonders gut machte, war [PAWN_possessive] tiefes Verständnis für das Verhalten der Tiere. Da Stierspringen sehr gefährlich ist, musste [PAWN_nameDef] oft verletzten Kollegen Erste Hilfe leisten.</VBE_Bullleaper.description>
+
+	<VBE_DroneOperator.title>Drohnenführer</VBE_DroneOperator.title>
+	<VBE_DroneOperator.titleFemale>Drohnenführerin</VBE_DroneOperator.titleFemale>
+	<VBE_DroneOperator.titleShort>Lotse</VBE_DroneOperator.titleShort>
+	<VBE_DroneOperator.titleShortFemale>Lotsin</VBE_DroneOperator.titleShortFemale>
+	<VBE_DroneOperator.description>[PAWN_nameDef] wurde angeheuert, um die Abwehrdrohnen eines großen systeminternen Frachters zu überwachen. Als menschliches Auge sollte [PAWN_pronoun] verhindern, dass gerissenere Piraten an den automatischen Systemen vorbeischlüpften, doch zwischen den Anlegestellen bestand [PAWN_possessive]e Arbeit oft lange Zeit nur aus Wartung und dem Anstarren leerer Bildschirme. Als das Schiff für eine Überführung in ein anderes System eingezogen wurde, dachte sich [PAWN_pronoun] nichts dabei und machte weiter wie bisher. [PAWN_pronoun] schlummerte tief und fest, als die erste Enterkapsel einschlug.</VBE_DroneOperator.description>
+
+	<VBE_CultLeader.title>Kultführer</VBE_CultLeader.title>
+	<VBE_CultLeader.titleFemale>Kultführerin</VBE_CultLeader.titleFemale>
+	<VBE_CultLeader.titleShort>Kultist</VBE_CultLeader.titleShort>
+	<VBE_CultLeader.titleShortFemale>Kultistin</VBE_CultLeader.titleShortFemale>
+	<VBE_CultLeader.description>[PAWN_nameDef] hielt die Zügel eines gefürchteten Kults in der Hand und leitete abscheuliche Rituale. [PAWN_pronoun] schwelgte in der Folter und Opferung von Menschen, um ihre gnadenlose Gottheit zu besänftigen. Alle Mitglieder mussten ihre Identität hinter schaurigen Masken und zeremoniellen Roben verbergen. Niemand wagte es, den Kult lebend zu verlassen. Bis jetzt.</VBE_CultLeader.description>
+
+	<VBE_AdventurousDreamer.title>abenteuerlustiger Träumer</VBE_AdventurousDreamer.title>
+	<VBE_AdventurousDreamer.titleFemale>abenteuerlustige Träumerin</VBE_AdventurousDreamer.titleFemale>
+	<VBE_AdventurousDreamer.titleShort>Träumer</VBE_AdventurousDreamer.titleShort>
+	<VBE_AdventurousDreamer.titleShortFemale>Träumerin</VBE_AdventurousDreamer.titleShortFemale>
+	<VBE_AdventurousDreamer.description>[PAWN_nameDef] verschlang in [PAWN_possessive]er Kindheit fantastische Geschichten in jeder Form und träumte davon, wundersame Welten zu erkunden und Schätze aller Art zu finden. Mit der Zeit fand [PAWN_pronoun] sich zwar mit dem Alltag ab, verlor aber nie diesen Funken Hoffnung auf etwas Aufregenderes.</VBE_AdventurousDreamer.description>
+
+	<VBE_Standardbearer.title>Bannerträger</VBE_Standardbearer.title>
+	<VBE_Standardbearer.titleFemale>Bannerträgerin</VBE_Standardbearer.titleFemale>
+	<VBE_Standardbearer.titleShort>Bannerträger</VBE_Standardbearer.titleShort>
+	<VBE_Standardbearer.titleShortFemale>Bannerträgerin</VBE_Standardbearer.titleShortFemale>
+	<VBE_Standardbearer.description>[PAWN_nameDef] war {PAWN_gender ? ein furchtloser Bannerträger : eine furchtlose Bannerträgerin}, {PAWN_gender ? dem : der} das Symbol [PAWN_possessive]es Volkes in die Schlacht anvertraut wurde. [PAWN_pronoun] war für strategisches Denken und Kampfgeschick bekannt und konnte mit dem Banner je nach Lage den Angriff anführen oder den Rückzug leiten. [PAWN_possessive]e Verdienste brachten {PAWN_gender ? ihm : ihr} eine privilegierte Stellung ein, die [PAWN_objective] von Aufgaben wie Kochen und Graben befreite.</VBE_Standardbearer.description>
+
+	<VBE_MidworldProgrammer.title>Mittwelt-Programmierer</VBE_MidworldProgrammer.title>
+	<VBE_MidworldProgrammer.titleFemale>Mittwelt-Programmiererin</VBE_MidworldProgrammer.titleFemale>
+	<VBE_MidworldProgrammer.titleShort>Programmierer</VBE_MidworldProgrammer.titleShort>
+	<VBE_MidworldProgrammer.titleShortFemale>Programmiererin</VBE_MidworldProgrammer.titleShortFemale>
+	<VBE_MidworldProgrammer.description>[PAWN_nameDef] träumte davon, {PAWN_gender ? Programmierer : Programmiererin} zu werden und Software zu schreiben, die Leben rettet und das Wohlbefinden der Menschen verbessert. Doch wie so oft nahm das Leben eine unerwartete Wendung, und [PAWN_pronoun] entwickelte plötzlich hochmoderne Software für das Militär. Die Arbeit bot {PAWN_gender ? ihm : ihr} reichlich Gelegenheit, [PAWN_possessive] Programmierwissen auszubauen und die Feinheiten moderner Waffentechnik gründlich zu verstehen. Obwohl es anders kam als geplant, nahm [PAWN_nameDef] die Herausforderung an und feilte weiter an [PAWN_possessive]en Fähigkeiten.</VBE_MidworldProgrammer.description>
+
+	<VBE_Landsknecht.title>Landsknecht</VBE_Landsknecht.title>
+	<VBE_Landsknecht.titleShort>Landsknecht</VBE_Landsknecht.titleShort>
+	<VBE_Landsknecht.description>[PAWN_nameDef] hielt sich in [PAWN_possessive]em Dorf gerade so über Wasser, als der Werber kam. Er versprach, [PAWN_pronoun] bekäme den ersten Sold im Voraus, also verkaufte [PAWN_nameDef] [PAWN_possessive] Werkzeug und ließ sich anwerben. Anfangs hatte [PAWN_pronoun] nur einen Spieß, doch mit der Zeit konnte [PAWN_pronoun] sich die prächtige Kleidung leisten, an der man einen erfolgreichen Söldner erkennt. [PAWN_pronoun] blieb [PAWN_possessive]en Grundsätzen stets treu: Stell nie die Befehle dessen infrage, der dich satt macht.</VBE_Landsknecht.description>
+
+	<VBE_CriminalPriest.title>krimineller Priester</VBE_CriminalPriest.title>
+	<VBE_CriminalPriest.titleFemale>kriminelle Priesterin</VBE_CriminalPriest.titleFemale>
+	<VBE_CriminalPriest.titleShort>Priester</VBE_CriminalPriest.titleShort>
+	<VBE_CriminalPriest.titleShortFemale>Priesterin</VBE_CriminalPriest.titleShortFemale>
+	<VBE_CriminalPriest.description>Irgendwie schaffte es [PAWN_nameDef], sich in einer kleinen Siedlerstadt auf einer Randwelt einen bequemen Posten im Klerus zu erschleichen. [PAWN_pronoun] nutzte diese Stellung oft zum eigenen Vorteil, sei es, indem [PAWN_pronoun] diejenigen erpresste, die zur Beichte kamen, oder indem [PAWN_pronoun] direkt Spenden stahl.\n\nIn dieser Zeit verließ sich [PAWN_nameDef] stark auf [PAWN_possessive] Charisma, um Konflikten aus dem Weg zu gehen.</VBE_CriminalPriest.description>
+
+	<VBE_IndustrialSoldier.title>Industriesoldat</VBE_IndustrialSoldier.title>
+	<VBE_IndustrialSoldier.titleFemale>Industriesoldatin</VBE_IndustrialSoldier.titleFemale>
+	<VBE_IndustrialSoldier.titleShort>Soldat</VBE_IndustrialSoldier.titleShort>
+	<VBE_IndustrialSoldier.titleShortFemale>Soldatin</VBE_IndustrialSoldier.titleShortFemale>
+	<VBE_IndustrialSoldier.description>[PAWN_nameDef] wurde in die Armee einer Industriemacht auf einer Mittwelt eingezogen. Nach der Ausbildung wurde [PAWN_pronoun] an die Front geschickt, wo [PAWN_pronoun] an einer unfassbar blutigen Schlacht teilnahm. Der Rest [PAWN_possessive]es Zuges kam in den Kämpfen ums Leben. Diese schreckliche Tragödie hat von [PAWN_nameDef] nur einen Schatten [PAWN_possessive]es früheren Selbst übrig gelassen.</VBE_IndustrialSoldier.description>
+
+	<VBE_LandscapePainter.title>Landschaftsmaler</VBE_LandscapePainter.title>
+	<VBE_LandscapePainter.titleFemale>Landschaftsmalerin</VBE_LandscapePainter.titleFemale>
+	<VBE_LandscapePainter.titleShort>Maler</VBE_LandscapePainter.titleShort>
+	<VBE_LandscapePainter.titleShortFemale>Malerin</VBE_LandscapePainter.titleShortFemale>
+	<VBE_LandscapePainter.description>Solange [PAWN_nameDef] denken kann, war es [PAWN_possessive] Lebenswerk, atemberaubende Landschaften festzuhalten. Auch wenn [PAWN_possessive]e Werke kaum Anerkennung fanden, tröstete sich [PAWN_nameDef] damit, dass [PAWN_pronoun] mit [PAWN_possessive]er Kunst über die Runden kam. Das einsame Leben, das damit einherging, hat [PAWN_objective] allerdings etwas weltabgewandt gemacht.</VBE_LandscapePainter.description>
+
+	<VBE_Dietetician.title>Diätassistent</VBE_Dietetician.title>
+	<VBE_Dietetician.titleFemale>Diätassistentin</VBE_Dietetician.titleFemale>
+	<VBE_Dietetician.titleShort>Diätassistent</VBE_Dietetician.titleShort>
+	<VBE_Dietetician.titleShortFemale>Diätassistentin</VBE_Dietetician.titleShortFemale>
+	<VBE_Dietetician.description>Das Interesse an Ernährung brachte [PAWN_nameDef] dazu, sich auf die Behandlung von Patienten mit klinischen Erkrankungen durch persönliche Ernährungspläne zu spezialisieren. Trotz aller Schwierigkeiten blieb [PAWN_nameDef] dabei, [PAWN_possessive] Wissen über Lebensmittel und Ernährung zu nutzen, um das Leben [PAWN_possessive]er Patienten zum Besseren zu verändern.</VBE_Dietetician.description>
+
+	<VBE_ArtCritic.title>Kunstkritiker</VBE_ArtCritic.title>
+	<VBE_ArtCritic.titleFemale>Kunstkritikerin</VBE_ArtCritic.titleFemale>
+	<VBE_ArtCritic.titleShort>Kritiker</VBE_ArtCritic.titleShort>
+	<VBE_ArtCritic.titleShortFemale>Kritikerin</VBE_ArtCritic.titleShortFemale>
+	<VBE_ArtCritic.description>[PAWN_nameDef] hat sich als {PAWN_gender ? einer der einflussreichsten Kritiker : eine der einflussreichsten Kritikerinnen} einen Namen gemacht. [PAWN_possessive]e Rezensionen konnten Karrieren begründen oder zerstören.</VBE_ArtCritic.description>
+
+	<VBE_IndustrialWorldCounterterrorist.title>Industriewelt-Terrorabwehr</VBE_IndustrialWorldCounterterrorist.title>
+	<VBE_IndustrialWorldCounterterrorist.titleShort>Terrorabwehr</VBE_IndustrialWorldCounterterrorist.titleShort>
+	<VBE_IndustrialWorldCounterterrorist.description>[PAWN_nameDef] diente in einer Antiterroreinheit auf einer zersplitterten Industriewelt. [PAWN_pronoun] verstand die Gründe für ihren Einsatz, lehnte aber die brutalen Methoden gegen Unschuldige entschieden ab. [PAWN_pronoun] erwarb beachtliche Fähigkeiten in Rhetorik, Verhandlung, Kampf und Erster Hilfe. Alltägliche Fertigkeiten blieben dagegen auf der Strecke, da sich Reinigungs- und Kantinenpersonal um das meiste kümmerten.</VBE_IndustrialWorldCounterterrorist.description>
+
+	<VBE_Chemist.title>Chemiker</VBE_Chemist.title>
+	<VBE_Chemist.titleFemale>Chemikerin</VBE_Chemist.titleFemale>
+	<VBE_Chemist.titleShort>Chemiker</VBE_Chemist.titleShort>
+	<VBE_Chemist.titleShortFemale>Chemikerin</VBE_Chemist.titleShortFemale>
+	<VBE_Chemist.description>[PAWN_nameDef] beherrscht die Kunst der Chemie meisterhaft. Das erwies sich im Leben als ziemlich vielseitig: Ob Vulkanmodell für den Schulwettbewerb oder selbst gebaute Bombe, die Chancen stehen gut, dass [PAWN_nameDef] weiß, wie man es herstellt.</VBE_Chemist.description>
+
+	<VBE_TaxCollector.title>Steuereintreiber</VBE_TaxCollector.title>
+	<VBE_TaxCollector.titleFemale>Steuereintreiberin</VBE_TaxCollector.titleFemale>
+	<VBE_TaxCollector.titleShort>Eintreiber</VBE_TaxCollector.titleShort>
+	<VBE_TaxCollector.titleShortFemale>Eintreiberin</VBE_TaxCollector.titleShortFemale>
+	<VBE_TaxCollector.description>[PAWN_nameDef] wurde beauftragt, von den Händlern [PAWN_possessive]er Siedlung Steuern und andere Abgaben einzutreiben. Wegen [PAWN_possessive]er Arbeit war [PAWN_pronoun] {PAWN_gender ? einer : eine} der meistgehassten Menschen der Stadt, aber der Anteil, den [PAWN_pronoun] von den Steuern abzweigte, machte die Sache lohnend.</VBE_TaxCollector.description>
+
+	<VBE_ReluctantCadet.title>widerwilliger Kadett</VBE_ReluctantCadet.title>
+	<VBE_ReluctantCadet.titleFemale>widerwillige Kadettin</VBE_ReluctantCadet.titleFemale>
+	<VBE_ReluctantCadet.titleShort>Kadett</VBE_ReluctantCadet.titleShort>
+	<VBE_ReluctantCadet.titleShortFemale>Kadettin</VBE_ReluctantCadet.titleShortFemale>
+	<VBE_ReluctantCadet.description>[PAWN_nameDef] wurde in ein imperiales Ausbildungsprogramm für Jugendliche aufgenommen. [PAWN_pronoun] zeigte keinerlei Begeisterung und fiel dementsprechend in den meisten Fächern durch. Weil [PAWN_pronoun] sich weigerte mitzumachen, blieb {PAWN_gender ? ihm : ihr} aber viel Zeit, sich mit Freunden zu unterhalten und verschiedene Hobbys auszuprobieren.</VBE_ReluctantCadet.description>
+
+	<VBE_OrphanThief.title>Waisendieb</VBE_OrphanThief.title>
+	<VBE_OrphanThief.titleFemale>Waisendiebin</VBE_OrphanThief.titleFemale>
+	<VBE_OrphanThief.titleShort>Waise</VBE_OrphanThief.titleShort>
+	<VBE_OrphanThief.description>Als [PAWN_nameDef] noch klein war, wurden [PAWN_possessive]e Eltern eingesperrt, weil sie sich gegen die örtliche Regierung ausgesprochen hatten. [PAWN_pronoun] musste Essen stehlen, um zu überleben, und wurde bald {PAWN_gender ? ein geschickter Dieb : eine geschickte Diebin}. Seitdem verlässt [PAWN_pronoun] sich nur ungern auf andere.\n\nAls Hobby begann [PAWN_nameDef], Helme zu sammeln, die [PAWN_pronoun] der Militärpolizei gestohlen hatte.</VBE_OrphanThief.description>
+
+	<VBE_PrivateContractor.title>privater Sicherheitsdienstleister</VBE_PrivateContractor.title>
+	<VBE_PrivateContractor.titleFemale>private Sicherheitsdienstleisterin</VBE_PrivateContractor.titleFemale>
+	<VBE_PrivateContractor.titleShort>Söldner</VBE_PrivateContractor.titleShort>
+	<VBE_PrivateContractor.titleShortFemale>Söldnerin</VBE_PrivateContractor.titleShortFemale>
+	<VBE_PrivateContractor.description>[PAWN_nameDef] arbeitet immer für den Meistbietenden. Durch [PAWN_possessive]e militärische Vergangenheit ist [PAWN_pronoun] {PAWN_gender ? ein guter Schütze : eine gute Schützin}. Weil [PAWN_pronoun] bei vielen zwielichtigen Geschäften dabei war, hat [PAWN_pronoun] außerdem einiges übers Verhandeln gelernt.</VBE_PrivateContractor.description>
+
+	<VBE_MattressTester.title>Matratzentester</VBE_MattressTester.title>
+	<VBE_MattressTester.titleFemale>Matratzentesterin</VBE_MattressTester.titleFemale>
+	<VBE_MattressTester.titleShort>Matratze</VBE_MattressTester.titleShort>
+	<VBE_MattressTester.description>[PAWN_nameDef] wurde dafür bezahlt, in verschiedenen Betten Nickerchen zu machen und sie nach Weichheit und Schlafqualität zu bewerten. Die Leute meinten oft, [PAWN_pronoun] habe „den besten Job der Welt“, schließlich waren Nickerchen vertraglich vorgeschrieben.</VBE_MattressTester.description>
+
+	<VBE_ExtranetTroll.title>Extranet-Troll</VBE_ExtranetTroll.title>
+	<VBE_ExtranetTroll.titleShort>Troll</VBE_ExtranetTroll.titleShort>
+	<VBE_ExtranetTroll.description>[PAWN_nameDef] verbrachte die Tage damit, im Auftrag [PAWN_possessive]er Arbeitgeber Desinformation im Extranet zu verbreiten. Irgendwann wurde [PAWN_pronoun] nicht mehr gebraucht und gefeuert, und ohne verwertbare Fähigkeiten musste [PAWN_pronoun] sich mit miesen Aushilfsjobs ohne Perspektive durchschlagen, nur um sich zu ernähren.</VBE_ExtranetTroll.description>
+
+	<VBE_PirateKid.title>Piratenkind</VBE_PirateKid.title>
+	<VBE_PirateKid.titleShort>Pirat</VBE_PirateKid.titleShort>
+	<VBE_PirateKid.titleShortFemale>Piratin</VBE_PirateKid.titleShortFemale>
+	<VBE_PirateKid.description>[PAWN_nameDef] wurde schon als kleines Kind von Piraten entführt. Weil [PAWN_pronoun] so klein war, passte [PAWN_pronoun] in die engen Wartungsschächte geenterter Schiffe, um dort wertvolle elektronische Bauteile zu stehlen. Ganz nebenbei lernte [PAWN_pronoun] auch, Verbrennungen durch Stromschläge ziemlich gut zu behandeln.</VBE_PirateKid.description>
+
+	<VBE_ProsecutedWarVeteran.title>verurteilter Kriegsveteran</VBE_ProsecutedWarVeteran.title>
+	<VBE_ProsecutedWarVeteran.titleFemale>verurteilte Kriegsveteranin</VBE_ProsecutedWarVeteran.titleFemale>
+	<VBE_ProsecutedWarVeteran.titleShort>Veteran</VBE_ProsecutedWarVeteran.titleShort>
+	<VBE_ProsecutedWarVeteran.titleShortFemale>Veteranin</VBE_ProsecutedWarVeteran.titleShortFemale>
+	<VBE_ProsecutedWarVeteran.description>[PAWN_nameDef] kämpfte in einem erbitterten Bürgerkrieg auf der Verliererseite. [PAWN_pronoun] war in der Kunst des Kampfes und im Chaos des Häuserkampfs ausgebildet. Doch als die Waffen schwiegen, musste [PAWN_pronoun] sich für [PAWN_possessive]e Taten vor Gericht verantworten. Am Ende wurde [PAWN_pronoun] degradiert und aus der Gesellschaft verbannt. Mit eingerosteten Fähigkeiten und ruiniertem Ruf fiel es [PAWN_nameDef] schwer, sich wieder an das zivile Leben zu gewöhnen.</VBE_ProsecutedWarVeteran.description>
+
+	<VBE_IncompetentPilot.title>unfähiger Pilot</VBE_IncompetentPilot.title>
+	<VBE_IncompetentPilot.titleFemale>unfähige Pilotin</VBE_IncompetentPilot.titleFemale>
+	<VBE_IncompetentPilot.titleShort>Unfähig</VBE_IncompetentPilot.titleShort>
+	<VBE_IncompetentPilot.description>[PAWN_nameDef] war {PAWN_gender ? Steuermann : Steuerfrau} eines großen Frachtschiffs. Durch eine unglückliche Verkettung von Ereignissen, an denen [PAWN_pronoun] teilweise selbst schuld war, wurde die gesamte Besatzung bei einem bizarren Unfall vom Fusionsantrieb des Schiffs verdampft. Aus Angst vor Vergeltung funkte [PAWN_pronoun] ein vorbeifliegendes Piratenschiff an und schaffte es, sich eine sichere Überfahrt zu einer anderen Welt zu erschwatzen, um dort neu anzufangen und die Fehler der Vergangenheit hoffentlich zu vergessen.</VBE_IncompetentPilot.description>
+
+	<VBE_Marauder.title>Plünderer</VBE_Marauder.title>
+	<VBE_Marauder.titleFemale>Plünderin</VBE_Marauder.titleFemale>
+	<VBE_Marauder.titleShort>Plünderer</VBE_Marauder.titleShort>
+	<VBE_Marauder.titleShortFemale>Plünderin</VBE_Marauder.titleShortFemale>
+	<VBE_Marauder.description>[PAWN_nameDef] verbrachte den Großteil [PAWN_possessive]es Lebens als {PAWN_gender ? Kämpfer : Kämpferin} in einer nomadischen Flotte von Weltraumpiraten, bis diese an internen Streitigkeiten zerbrach. [PAWN_pronoun] erlebte viele Schlachten, kam aber nie auch nur in die Nähe eines Buches.</VBE_Marauder.description>
+
+	<VBE_ArchotechFanatic.title>Archotech-Fanatiker</VBE_ArchotechFanatic.title>
+	<VBE_ArchotechFanatic.titleFemale>Archotech-Fanatikerin</VBE_ArchotechFanatic.titleFemale>
+	<VBE_ArchotechFanatic.titleShort>Archofanatiker</VBE_ArchotechFanatic.titleShort>
+	<VBE_ArchotechFanatic.titleShortFemale>Archofanatikerin</VBE_ArchotechFanatic.titleShortFemale>
+	<VBE_ArchotechFanatic.description>[PAWN_nameDef] behauptet, [PAWN_possessive] Geist sei von einem allmächtigen Wesen heimgesucht worden, das sich durch fortschrittliche Archotech-Objekte offenbart. [PAWN_nameDef] zeigt eine große Neigung zu Technik und Forschung, empfindet aber einen ebenso starken Abscheu gegenüber Pflanzen und Tieren.</VBE_ArchotechFanatic.description>
+
+	<VBE_PondDesigner.title>Teichdesigner</VBE_PondDesigner.title>
+	<VBE_PondDesigner.titleFemale>Teichdesignerin</VBE_PondDesigner.titleFemale>
+	<VBE_PondDesigner.titleShort>Gärtner</VBE_PondDesigner.titleShort>
+	<VBE_PondDesigner.titleShortFemale>Gärtnerin</VBE_PondDesigner.titleShortFemale>
+	<VBE_PondDesigner.description>[PAWN_nameDef] legte extravagante Teiche für Reiche an. [PAWN_possessive] Wissen über die Flora und Fauna des Wassers und ihr Zusammenspiel ist unübertroffen. Eines Tages setzte ein Kunde einen neuen Fisch in einen [PAWN_possessive]er Teiche und zerstörte damit das empfindliche Ökosystem. Das brachte für [PAWN_nameDef] das Fass zum Überlaufen: [PAWN_pronoun] ließ alles zurück und nahm das erste Schiff zum Rand, wo [PAWN_pronoun] sich [PAWN_possessive]en Traum erfüllen will, ein ganz neues Ökosystem im planetaren Maßstab zu erschaffen.</VBE_PondDesigner.description>
+
+	<VBE_Cryonic.title>Eiskonserve</VBE_Cryonic.title>
+	<VBE_Cryonic.titleShort>Eiskonserve</VBE_Cryonic.titleShort>
+	<VBE_Cryonic.description>[PAWN_nameDef] stammt aus einer Zivilisation, die in einer Eiszeit unterging, die [PAWN_possessive]e Heimatwelt verwüstete. [PAWN_possessive] Körper blieb jahrhundertelang im Eis erhalten, bis eine archäologische Expedition einer Glitzerwelt [PAWN_objective] barg und auf ihrem Planeten mit fortschrittlichen Mechanitenseren wiederbelebte. Da [PAWN_pronoun] kein Forschungsobjekt bleiben wollte, floh [PAWN_nameDef] mit Hilfe einer Gruppe von Menschenrechtsaktivisten. Seitdem misstraut [PAWN_pronoun] Fremden, hat aber während [PAWN_possessive]er Zeit im Labor auch einiges an Wissen aufgeschnappt.</VBE_Cryonic.description>
+
+	<VBE_Masterofceremonies.title>Zeremonienmeister</VBE_Masterofceremonies.title>
+	<VBE_Masterofceremonies.titleFemale>Zeremonienmeisterin</VBE_Masterofceremonies.titleFemale>
+	<VBE_Masterofceremonies.titleShort>Schlichter</VBE_Masterofceremonies.titleShort>
+	<VBE_Masterofceremonies.titleShortFemale>Schlichterin</VBE_Masterofceremonies.titleShortFemale>
+	<VBE_Masterofceremonies.description>[PAWN_nameDef] war {PAWN_gender ? Zeremonienmeister : Zeremonienmeisterin}. [PAWN_pronoun] lernte jahrzehntelang, nur um die Mindestanforderungen dieses Amtes zu erfüllen: [PAWN_pronoun] musste die Tausenden komplizierten Rituale auswendig kennen, die diplomatische Treffen auf [PAWN_possessive]er Welt regelten, einschließlich der korrekten Art, jemanden hinzurichten, der einen Fehler macht. In [PAWN_possessive]er Kultur ist Krieg so gut wie verschwunden: Noch nie hat es jemand geschafft, das Ritual zur Kriegserklärung fehlerfrei bis zum Ende durchzuführen. Nun hofft [PAWN_pronoun], denselben Frieden an den Rand zu bringen, ein Ritual nach dem anderen.</VBE_Masterofceremonies.description>
+
+	<VBE_ChemfuelFarmer.title>Spritfarmer</VBE_ChemfuelFarmer.title>
+	<VBE_ChemfuelFarmer.titleFemale>Spritfarmerin</VBE_ChemfuelFarmer.titleFemale>
+	<VBE_ChemfuelFarmer.titleShort>Farmer</VBE_ChemfuelFarmer.titleShort>
+	<VBE_ChemfuelFarmer.titleShortFemale>Farmerin</VBE_ChemfuelFarmer.titleShortFemale>
+	<VBE_ChemfuelFarmer.description>[PAWN_nameDef] ist {PAWN_gender ? Unternehmer : Unternehmerin}. [PAWN_pronoun] erkannte sofort, wie viel Geld sich mit Sprit verdienen ließ, einem Stoff, der so weit verbreitet ist, dass die Nachfrage nie zu sinken scheint, egal wie viel man davon verkauft. Zuerst überredete [PAWN_pronoun] [PAWN_possessive]e Familie, eine Boomalopen-Ranch zu kaufen, dann die Nachbarn, Chemwurz anzubauen. Bald raffinierte die ganze Stadt alles, was sie in die Finger bekam. Seit dem Sturm letzten Sommer sucht [PAWN_pronoun] eine neue Stadt zum Leben. Egal wo: Familie, die [PAWN_objective] hält, hat [PAWN_pronoun] keine mehr.</VBE_ChemfuelFarmer.description>
+
+	<VBE_CoginTheMachine.title>Rädchen im Getriebe</VBE_CoginTheMachine.title>
+	<VBE_CoginTheMachine.titleShort>Rädchen</VBE_CoginTheMachine.titleShort>
+	<VBE_CoginTheMachine.description>[PAWN_nameDef] lebte auf einer äußerst durchorganisierten und effizienten Welt. Von Geburt an wurde [PAWN_pronoun] für eine einzige, hochspezialisierte Aufgabe ausgebildet: eine bestimmte Schraube in einem bestimmten Grauton zu lackieren. Eines Tages beschloss [PAWN_pronoun], die Schrauben grün zu lackieren. Die anderen Arbeiter kamen mit dieser unvorhergesehenen Änderung nicht zurecht und hörten auf zu arbeiten. Das Chaos breitete sich aus, und [PAWN_nameDef] musste bald von einer Welt fliehen, die in Anarchie versank.</VBE_CoginTheMachine.description>
+
+	<VBE_TrainDriver.title>Lokführer</VBE_TrainDriver.title>
+	<VBE_TrainDriver.titleFemale>Lokführerin</VBE_TrainDriver.titleFemale>
+	<VBE_TrainDriver.titleShort>Lokführer</VBE_TrainDriver.titleShort>
+	<VBE_TrainDriver.titleShortFemale>Lokführerin</VBE_TrainDriver.titleShortFemale>
+	<VBE_TrainDriver.description>[PAWN_nameDef] liebt Züge. Früher fuhr [PAWN_pronoun] eine Dampflok auf einer kleinen Strecke durch eine idyllische Landschaft. Jeden Morgen begrüßte [PAWN_pronoun] die verschlafenen Dörfer entlang der Strecke mit einem fröhlichen Pfiff. [PAWN_possessive]e einzige Sorge war, genug Kohle zu schaufeln, damit die Lok lief, und den Zug ab und zu zu reparieren. Eines Tages musste [PAWN_pronoun] in einem Dorf halten. Ein wütender, übernächtigter Mob nutzte die Gelegenheit, um den Zug zu zerstören, und [PAWN_nameDef] beschloss zu verschwinden, bevor ihnen einfiel, wer für den Pfiff verantwortlich war.</VBE_TrainDriver.description>
+
+	<VBE_ClonedHeir.title>geklonter Erbe</VBE_ClonedHeir.title>
+	<VBE_ClonedHeir.titleFemale>geklonte Erbin</VBE_ClonedHeir.titleFemale>
+	<VBE_ClonedHeir.titleShort>Klon</VBE_ClonedHeir.titleShort>
+	<VBE_ClonedHeir.description>[PAWN_nameDef] wurde erschaffen, um den verschollenen Erben eines Adelshauses zu ersetzen, geriet aber nicht ganz wie geplant. Trotz aller Bemühungen [PAWN_possessive]er Lehrer interessierte sich [PAWN_pronoun] weit mehr für Blutvergießen als für die Feinheiten des Hoflebens.\n\nAls sich herausstellte, dass der Erbe doch noch lebte, wurde [PAWN_nameDef] ausrangiert, um Platz für [PAWN_possessive]e genetische Vorlage zu machen.</VBE_ClonedHeir.description>
+
+	<VBE_MedicineProdigy.title>medizinisches Wunderkind</VBE_MedicineProdigy.title>
+	<VBE_MedicineProdigy.titleShort>Wunderkind</VBE_MedicineProdigy.titleShort>
+	<VBE_MedicineProdigy.description>[PAWN_nameDef] wurde auf einer überbevölkerten Urbwelt geboren und zeigte schon früh eine bemerkenswerte Begabung für Medizin. Aus dem regulären Schulsystem geholt und in ein Sonderprogramm für Hochbegabte aufgenommen, erhielt [PAWN_pronoun] die beste Ausbildung, die man für Geld kaufen konnte, aber kaum Zeit, sich sozial zu entwickeln oder etwas Riskantes zu wagen.\n\nFür [PAWN_possessive]e Gönner war [PAWN_pronoun] eine teure Investition.</VBE_MedicineProdigy.description>
+
+	<VBE_CorruptPolitician.title>korrupter Politiker</VBE_CorruptPolitician.title>
+	<VBE_CorruptPolitician.titleFemale>korrupte Politikerin</VBE_CorruptPolitician.titleFemale>
+	<VBE_CorruptPolitician.titleShort>Politiker</VBE_CorruptPolitician.titleShort>
+	<VBE_CorruptPolitician.titleShortFemale>Politikerin</VBE_CorruptPolitician.titleShortFemale>
+	<VBE_CorruptPolitician.description>[PAWN_nameDef] hatte ein Talent dafür zu lügen, ohne erwischt zu werden, und nutzte es, um gewählt zu werden und dann gewaltige Summen zu veruntreuen. Als [PAWN_possessive]e Lügen [PAWN_objective] schließlich einholten, erschoss [PAWN_pronoun] einen Friedenswächter und floh vom Planeten.</VBE_CorruptPolitician.description>
+
+	<VBE_ImperialCircusPerformer.title>imperialer Zirkusartist</VBE_ImperialCircusPerformer.title>
+	<VBE_ImperialCircusPerformer.titleFemale>imperiale Zirkusartistin</VBE_ImperialCircusPerformer.titleFemale>
+	<VBE_ImperialCircusPerformer.titleShort>Clown</VBE_ImperialCircusPerformer.titleShort>
+	<VBE_ImperialCircusPerformer.titleShortFemale>Clownin</VBE_ImperialCircusPerformer.titleShortFemale>
+	<VBE_ImperialCircusPerformer.description>Freunde kennen [PAWN_objective] als [PAWN_nameDef], doch in allen Systemen ist [PAWN_pronoun] als „[PAWN_nameDef] {PAWN_gender ? der Fabelhafte : die Fabelhafte}“ bekannt. [PAWN_nameDef] führte für den imperialen Adel Theaterstücke und akrobatische Kunststücke auf. [PAWN_pronoun] prahlt gern mit [PAWN_possessive]er Anhängerschaft, die jede [PAWN_possessive]er Vorstellungen besucht. Allerdings weiß niemand so genau, wie viele [PAWN_possessive]er Geschichten einfach erfunden sind.</VBE_ImperialCircusPerformer.description>
+
+	<VBE_CorporateMascot.title>Firmenmaskottchen</VBE_CorporateMascot.title>
+	<VBE_CorporateMascot.titleShort>Maskottchen</VBE_CorporateMascot.titleShort>
+	<VBE_CorporateMascot.description>[PAWN_nameDef] war {PAWN_gender ? ein kostümierter Animateur : eine kostümierte Animateurin} bei einem moralisch fragwürdigen Unterhaltungskonzern. Für einen Hungerlohn musste [PAWN_pronoun] in einem deprimierenden weißen Tierkostüm tanzen.</VBE_CorporateMascot.description>
+
+	<VBE_DeepSpaceScrapper.title>Tiefraum-Schrottsammler</VBE_DeepSpaceScrapper.title>
+	<VBE_DeepSpaceScrapper.titleFemale>Tiefraum-Schrottsammlerin</VBE_DeepSpaceScrapper.titleFemale>
+	<VBE_DeepSpaceScrapper.titleShort>Schrottsammler</VBE_DeepSpaceScrapper.titleShort>
+	<VBE_DeepSpaceScrapper.titleShortFemale>Schrottsammlerin</VBE_DeepSpaceScrapper.titleShortFemale>
+	<VBE_DeepSpaceScrapper.description>Nach den vielen interstellaren Schlachten der letzten Zeit treiben unzählige Schiffswracks durchs All. [PAWN_nameDef] hat die Aufgabe, diese Schiffe aufzuspüren und auszuschlachten. [PAWN_nameDef] verschrottet Schiffe im Orbit ebenso wie Wracks auf Planeten und verkauft Material und Teile. Da die Eigentumsverhältnisse dieser Schiffe nicht immer klar sind, steht [PAWN_nameDef] manchmal auf der falschen Seite des Gesetzes.</VBE_DeepSpaceScrapper.description>
+
+	<VBE_AquaponicWorker.title>Aquaponik-Arbeiter</VBE_AquaponicWorker.title>
+	<VBE_AquaponicWorker.titleFemale>Aquaponik-Arbeiterin</VBE_AquaponicWorker.titleFemale>
+	<VBE_AquaponicWorker.titleShort>Fischzüchter</VBE_AquaponicWorker.titleShort>
+	<VBE_AquaponicWorker.titleShortFemale>Fischzüchterin</VBE_AquaponicWorker.titleShortFemale>
+	<VBE_AquaponicWorker.description>[PAWN_nameDef] arbeitete früher in einem Aquaponik-Labor. [PAWN_pronoun] war dafür zuständig, Fisch und Gemüse für [PAWN_possessive]e Kolonie zu erzeugen. Die Arbeit war wichtig, ließ aber wenig Zeit für Geselligkeit.</VBE_AquaponicWorker.description>
+
+	<VBE_StewCooker.title>Eintopfkoch</VBE_StewCooker.title>
+	<VBE_StewCooker.titleFemale>Eintopfköchin</VBE_StewCooker.titleFemale>
+	<VBE_StewCooker.titleShort>Koch</VBE_StewCooker.titleShort>
+	<VBE_StewCooker.titleShortFemale>Köchin</VBE_StewCooker.titleShortFemale>
+	<VBE_StewCooker.description>[PAWN_nameDef] zog mit den langen Kolonnen mittelalterlicher Heere und war in den Lagern für die Eintopfkessel zuständig. Dank [PAWN_possessive]er Kenntnisse über einheimische Pflanzen und Pilze konnten die Rationen gestreckt werden, und als die Vorräte ausgingen, rettete das so manches Leben.</VBE_StewCooker.description>
+
+	<VBE_StarvingArtist.title>brotloser Künstler</VBE_StarvingArtist.title>
+	<VBE_StarvingArtist.titleFemale>brotlose Künstlerin</VBE_StarvingArtist.titleFemale>
+	<VBE_StarvingArtist.titleShort>Künstler</VBE_StarvingArtist.titleShort>
+	<VBE_StarvingArtist.titleShortFemale>Künstlerin</VBE_StarvingArtist.titleShortFemale>
+	<VBE_StarvingArtist.description>[PAWN_nameDef] war {PAWN_gender ? ein recht wohlhabender Kunststudent : eine recht wohlhabende Kunststudentin} auf einer Urbwelt. Ein Finanzcrash trieb [PAWN_objective] auf die Straße, wo [PAWN_pronoun] von [PAWN_possessive]en Gemälden lebte. [PAWN_pronoun] verdiente nicht viel, und was übrig blieb, steckte [PAWN_pronoun] in neues Material und in Futter für ein paar freundliche, treue Straßenhunde.</VBE_StarvingArtist.description>
+
+	<VBE_Foreman.title>Vorarbeiter</VBE_Foreman.title>
+	<VBE_Foreman.titleFemale>Vorarbeiterin</VBE_Foreman.titleFemale>
+	<VBE_Foreman.titleShort>Vorarbeiter</VBE_Foreman.titleShort>
+	<VBE_Foreman.titleShortFemale>Vorarbeiterin</VBE_Foreman.titleShortFemale>
+	<VBE_Foreman.description>[PAWN_nameDef] war {PAWN_gender ? Vorarbeiter : Vorarbeiterin} in einer Mine, in der Industriemetalle abgebaut wurden. [PAWN_pronoun] arbeitete Seite an Seite mit den Arbeitern, achtete auf ihre Sicherheit und motivierte sie. Wer unter [PAWN_nameDef] arbeitete, wurde anständig bezahlt und schätzte [PAWN_possessive]e Führung.</VBE_Foreman.description>
+
+	<VBE_GalleryJanitor.title>Galerie-Hausmeister</VBE_GalleryJanitor.title>
+	<VBE_GalleryJanitor.titleFemale>Galerie-Hausmeisterin</VBE_GalleryJanitor.titleFemale>
+	<VBE_GalleryJanitor.titleShort>Hausmeister</VBE_GalleryJanitor.titleShort>
+	<VBE_GalleryJanitor.titleShortFemale>Hausmeisterin</VBE_GalleryJanitor.titleShortFemale>
+	<VBE_GalleryJanitor.description>[PAWN_nameDef] arbeitete als {PAWN_gender ? Hausmeister : Hausmeisterin} in einer Galerie für moderne Kunst, konnte deren Reiz aber nie nachvollziehen. Eines Tages beschloss [PAWN_pronoun], einem asymmetrischen Kunstwerk im Wert von Millionen ein paar Pinselstriche hinzuzufügen. [PAWN_nameDef] machte Schlagzeilen, wurde gefeuert und bekam Hausverbot.</VBE_GalleryJanitor.description>
+
+	<VBE_HostessInTraining.title>Empfangschef in Ausbildung</VBE_HostessInTraining.title>
+	<VBE_HostessInTraining.titleFemale>Empfangsdame in Ausbildung</VBE_HostessInTraining.titleFemale>
+	<VBE_HostessInTraining.titleShort>Empfang</VBE_HostessInTraining.titleShort>
+	<VBE_HostessInTraining.description>[PAWN_nameDef] verbrachte [PAWN_possessive]e Kindheit viel im Restaurant [PAWN_possessive]er Eltern und bekam schließlich die Aufgabe, die Gäste zu ihren Plätzen zu führen. [PAWN_pronoun] war zwar {PAWN_gender ? kein gelernter Koch : keine gelernte Köchin}, bekam aber viel über die Vorlieben der Kundschaft mit, ebenso wie jede Menge Klatsch. Eines Tages endete das böse nach einem Streit mit einer verflossenen Liebe, und seitdem treibt [PAWN_pronoun] sich herum.</VBE_HostessInTraining.description>
+
+	<VBE_TunerPunk.title>Tuner-Punk</VBE_TunerPunk.title>
+	<VBE_TunerPunk.titleShort>Tuner</VBE_TunerPunk.titleShort>
+	<VBE_TunerPunk.titleShortFemale>Tunerin</VBE_TunerPunk.titleShortFemale>
+	<VBE_TunerPunk.description>[PAWN_nameDef] war eher {PAWN_gender ? ein Einzelgänger : eine Einzelgängerin} und fand Zugehörigkeit und Familie bei den Mechanikern, die mit aufgemotzten Autos Rennen fuhren. Das führte zu vielen Messerstechereien, rasanten Verfolgungsjagden und gelegentlichen Schusswunden, doch das hielt [PAWN_nameDef] nicht davon ab, den Wettkampf zu genießen.</VBE_TunerPunk.description>
+
+	<VBE_OliveFarmer.title>Olivenbauer</VBE_OliveFarmer.title>
+	<VBE_OliveFarmer.titleFemale>Olivenbäuerin</VBE_OliveFarmer.titleFemale>
+	<VBE_OliveFarmer.titleShort>Bauer</VBE_OliveFarmer.titleShort>
+	<VBE_OliveFarmer.titleShortFemale>Bäuerin</VBE_OliveFarmer.titleShortFemale>
+	<VBE_OliveFarmer.description>[PAWN_nameDef] war {PAWN_gender ? der glückliche Besitzer : die glückliche Besitzerin} einer Olivenplantage. Stundenlang pflegte [PAWN_pronoun] die Setzlinge und sagte [PAWN_possessive]er Familie immer, wenn sie darüber lachte: „Gib nie deinen letzten Setzling auf, was auch passiert, du kannst immer von vorn anfangen.“ Eines Tages fand man [PAWN_objective] in einer Flüchtlingsgruppe, wie [PAWN_pronoun] mit leerem Blick auf [PAWN_possessive]e letzten Habseligkeiten starrte: ein blutverschmiertes Bild und einen kleinen Setzling. Als es Zeit war aufzubrechen, ließ [PAWN_pronoun] den kleinen Olivenbaum zurück.</VBE_OliveFarmer.description>
+
+	<VBE_Florist.title>Florist</VBE_Florist.title>
+	<VBE_Florist.titleFemale>Floristin</VBE_Florist.titleFemale>
+	<VBE_Florist.titleShort>Florist</VBE_Florist.titleShort>
+	<VBE_Florist.titleShortFemale>Floristin</VBE_Florist.titleShortFemale>
+	<VBE_Florist.description>[PAWN_nameDef] ist eine sanfte Seele mit einem Talent für die Züchtung neuer Blumensorten. [PAWN_pronoun] liebte es, neue Blumen für alle möglichen Anlässe zu erschaffen, litt aber jedes Mal sehr, wenn jemand starb. Als die Seuche [PAWN_possessive]e Stadt heimsuchte, gehörte [PAWN_pronoun] zu den wenigen Überlebenden und wurde vor Trauer beinahe wahnsinnig, als [PAWN_pronoun] sah, wie viele gestorben waren. Die Stadt musste aufgegeben werden, doch ein paar Jahre später erzählten Reisende, sie sei nun vollständig von Blumen bedeckt, als wäre für jedes einzelne Opfer der Seuche eine Blume gesprossen.</VBE_Florist.description>
+
+	<VBE_ChildofTheAnimaTree.title>Kind des Animabaums</VBE_ChildofTheAnimaTree.title>
+	<VBE_ChildofTheAnimaTree.titleShort>Medium</VBE_ChildofTheAnimaTree.titleShort>
+	<VBE_ChildofTheAnimaTree.description>[PAWN_nameDef] wurde in unmittelbarer Nähe eines Animabaums geboren und wuchs dort auf. Im Dorf lernte [PAWN_pronoun], wie wichtig der Baum ist und wie man ihn richtig pflegt. Durch die viele Zeit beim Baum entwickelte [PAWN_pronoun] eine tiefe Verbindung zu den psychischen Energien dieser Welt.</VBE_ChildofTheAnimaTree.description>
+
+	<VBE_AnimatronicMechanic.title>Animatronik-Mechaniker</VBE_AnimatronicMechanic.title>
+	<VBE_AnimatronicMechanic.titleFemale>Animatronik-Mechanikerin</VBE_AnimatronicMechanic.titleFemale>
+	<VBE_AnimatronicMechanic.titleShort>Mechaniker</VBE_AnimatronicMechanic.titleShort>
+	<VBE_AnimatronicMechanic.titleShortFemale>Mechanikerin</VBE_AnimatronicMechanic.titleShortFemale>
+	<VBE_AnimatronicMechanic.description>[PAWN_nameDef] war {PAWN_gender ? ein Mechaniker : eine Mechanikerin}, {PAWN_gender ? der : die} sich auf den Bau von Animatronics spezialisiert hatte. [PAWN_possessive]e Kreationen kamen oft in Filmproduktionen, Restaurants, Freizeitparks und Theaterinszenierungen zum Einsatz.</VBE_AnimatronicMechanic.description>
+
+	<VBE_Simraised.title>simulationsaufgewachsen</VBE_Simraised.title>
+	<VBE_Simraised.titleShort>Behütet</VBE_Simraised.titleShort>
+	<VBE_Simraised.description>[PAWN_nameDef] wuchs in einer simulierten Umgebung aus Augmented- und Virtual-Reality-Elementen auf, in einer von Robotern betreuten, hermetisch abgeschlossenen Kuppel. Dieses ruhige Leben war sicher und idyllisch, ließ [PAWN_objective] aber nach mehr verlangen.</VBE_Simraised.description>
+
+	<VBE_BlacksmithApprentice.title>Schmiedelehrling</VBE_BlacksmithApprentice.title>
+	<VBE_BlacksmithApprentice.titleShort>Lehrling</VBE_BlacksmithApprentice.titleShort>
+	<VBE_BlacksmithApprentice.description>[PAWN_nameDef] ging als junger Lehrling bei {PAWN_gender ? einem angesehenen Schmied : einer angesehenen Schmiedin} in die Lehre. Zu [PAWN_possessive]en täglichen Aufgaben gehörte es, die Esse zu hüten, Material zu schleppen und manchmal kleinere, einfache Werkzeuge herzustellen.\n\nAm liebsten fertigte [PAWN_pronoun] kleine Dolche und Holzwaffen für die anderen Kinder, was [PAWN_objective] ziemlich beliebt machte.</VBE_BlacksmithApprentice.description>
+
+	<VBE_JuniorJeweler.title>Nachwuchsjuwelier</VBE_JuniorJeweler.title>
+	<VBE_JuniorJeweler.titleFemale>Nachwuchsjuwelierin</VBE_JuniorJeweler.titleFemale>
+	<VBE_JuniorJeweler.titleShort>Mineraloge</VBE_JuniorJeweler.titleShort>
+	<VBE_JuniorJeweler.titleShortFemale>Mineralogin</VBE_JuniorJeweler.titleShortFemale>
+	<VBE_JuniorJeweler.description>Als Kind war [PAWN_nameDef] fasziniert von Edelsteinen und Mineralien. [PAWN_pronoun] legte eine Sammlung an, lernte, Steine zu polieren und zu schleifen, und eignete sich ein enzyklopädisches Wissen über Mineralogie an.</VBE_JuniorJeweler.description>
+
+	<VBE_Jeweler.title>Juwelier</VBE_Jeweler.title>
+	<VBE_Jeweler.titleFemale>Juwelierin</VBE_Jeweler.titleFemale>
+	<VBE_Jeweler.titleShort>Juwelier</VBE_Jeweler.titleShort>
+	<VBE_Jeweler.titleShortFemale>Juwelierin</VBE_Jeweler.titleShortFemale>
+	<VBE_Jeweler.description>[PAWN_nameDef] prüfte, schliff, polierte und verkaufte Edelsteine und exotische Mineralien aller Art. [PAWN_pronoun] kann zehn Quarzarten allein am Glanz unterscheiden.</VBE_Jeweler.description>
+
+	<VBE_BloodKnight.title>Blutritter</VBE_BloodKnight.title>
+	<VBE_BloodKnight.titleFemale>Blutritterin</VBE_BloodKnight.titleFemale>
+	<VBE_BloodKnight.titleShort>Blutritter</VBE_BloodKnight.titleShort>
+	<VBE_BloodKnight.titleShortFemale>Blutritterin</VBE_BloodKnight.titleShortFemale>
+	<VBE_BloodKnight.description>[PAWN_nameDef] war {PAWN_gender ? ein Blutritter : eine Blutritterin} des Imperiums und hatte sich diesen Titel durch jahrelanges, hartes und potenziell tödliches Training verdient. [PAWN_possessive]e Pflicht und [PAWN_possessive] einziger Daseinszweck für das Imperium war es, jeden niederzustrecken, der seine Herrschaft herauszufordern wagte. [PAWN_nameDef] ist gnadenlos und tut alles, was in [PAWN_possessive]er Macht steht, um [PAWN_possessive]e Feinde ins Jenseits zu befördern.</VBE_BloodKnight.description>
+
+	<VBE_MedievalOrphan.title>Mittelalter-Waise</VBE_MedievalOrphan.title>
+	<VBE_MedievalOrphan.titleShort>Waise</VBE_MedievalOrphan.titleShort>
+	<VBE_MedievalOrphan.description>[PAWN_nameDef] wuchs als Kind eines mittelalterlichen Fußsoldaten auf. Früh in [PAWN_possessive]er Jugend fiel [PAWN_possessive] Vater auf einem Feldzug, und die Familie musste von einer kargen Rente leben, aufgebessert durch das wenige, was [PAWN_nameDef] mit einfachen Webwaren und Gemüseanbau verdiente. Die Jahre, in denen [PAWN_pronoun] sich gerade so durchschlug, haben [PAWN_objective] abgehärtet und etwas unnahbar gemacht.</VBE_MedievalOrphan.description>
+
+	<VBE_StrangeChild.title>seltsames Kind</VBE_StrangeChild.title>
+	<VBE_StrangeChild.titleShort>Psychopath</VBE_StrangeChild.titleShort>
+	<VBE_StrangeChild.titleShortFemale>Psychopathin</VBE_StrangeChild.titleShortFemale>
+	<VBE_StrangeChild.description>[PAWN_nameDef] quälte gern kleine Tiere und, als [PAWN_pronoun] älter wurde, auch Menschen. Das verschaffte {PAWN_gender ? ihm : ihr} ein einzigartiges Verständnis des Körpers, hemmte aber [PAWN_possessive]e sozialen Fähigkeiten erheblich.</VBE_StrangeChild.description>
+
+	<VBE_TravelingLocksmith.title>fahrender Schlosser</VBE_TravelingLocksmith.title>
+	<VBE_TravelingLocksmith.titleFemale>fahrende Schlosserin</VBE_TravelingLocksmith.titleFemale>
+	<VBE_TravelingLocksmith.titleShort>Schlosser</VBE_TravelingLocksmith.titleShort>
+	<VBE_TravelingLocksmith.titleShortFemale>Schlosserin</VBE_TravelingLocksmith.titleShortFemale>
+	<VBE_TravelingLocksmith.description>[PAWN_nameDef] war als {PAWN_gender ? Schlosser : Schlosserin} die meiste Zeit zwischen Aufträgen in verschiedenen Städten unterwegs. [PAWN_possessive]e Arbeit reichte vom Schlösserknacken und Türeneinbauen bis zur Reparatur filigraner Mechanismen und zum Tresorknacken. In der Freizeit stellte [PAWN_nameDef] gern Werkzeuge her und genoss das Leben auf der Straße.</VBE_TravelingLocksmith.description>
+
+	<VBE_PodChild.title>Kapselkind</VBE_PodChild.title>
+	<VBE_PodChild.titleShort>Entkommen</VBE_PodChild.titleShort>
+	<VBE_PodChild.description>Kurz nach der Geburt von [PAWN_nameDef] steuerte [PAWN_possessive] Heimatplanet rasant auf einen Atomkrieg zu. [PAWN_pronoun] wurde in Kryptoschlaf versetzt und so in relative Sicherheit gebracht. Nach jahrzehntelangem Treiben im Tiefschlaf wurde [PAWN_pronoun] von einer Siedlergemeinschaft gefunden. Angesichts des schieren Glücks, das [PAWN_objective] überleben ließ, versucht [PAWN_nameDef], das Leben von der heiteren Seite zu sehen.</VBE_PodChild.description>
+
+	<VBE_ChildSoldier.title>Kindersoldat</VBE_ChildSoldier.title>
+	<VBE_ChildSoldier.titleFemale>Kindersoldatin</VBE_ChildSoldier.titleFemale>
+	<VBE_ChildSoldier.titleShort>Soldat</VBE_ChildSoldier.titleShort>
+	<VBE_ChildSoldier.titleShortFemale>Soldatin</VBE_ChildSoldier.titleShortFemale>
+	<VBE_ChildSoldier.description>[PAWN_nameDef] wurde schon sehr früh aufgenommen und an die Schrecken des Krieges gewöhnt. [PAWN_pronoun] war für sich genommen {PAWN_gender ? ein fähiger Soldat : eine fähige Soldatin}, tat sich aber vor allem dabei hervor, unauffällig Verwundete zu versorgen und feindliche Lager auszuspionieren.</VBE_ChildSoldier.description>
+
+	<VBE_ForsakenPatriot.title>verstoßener Patriot</VBE_ForsakenPatriot.title>
+	<VBE_ForsakenPatriot.titleFemale>verstoßene Patriotin</VBE_ForsakenPatriot.titleFemale>
+	<VBE_ForsakenPatriot.titleShort>Patriot</VBE_ForsakenPatriot.titleShort>
+	<VBE_ForsakenPatriot.titleShortFemale>Patriotin</VBE_ForsakenPatriot.titleShortFemale>
+	<VBE_ForsakenPatriot.description>[PAWN_nameDef] diente [PAWN_possessive]er Fraktion mit Hingabe und Überzeugung als {PAWN_gender ? verdeckter Agent : verdeckte Agentin}. Eine Operation ging schief, und um politische Spannungen zu entschärfen, sollte [PAWN_possessive] Tod arrangiert werden. Für [PAWN_possessive]e Treue wurde [PAWN_pronoun] jedoch mit einer vorgetäuschten Hinrichtung und dem Exil belohnt, unter der Bedingung, nie zurückzukehren, um die Machenschaften [PAWN_possessive]er Fraktion nicht zu gefährden.</VBE_ForsakenPatriot.description>
+
+	<VBE_BloodlineFounder.title>Stammvater</VBE_BloodlineFounder.title>
+	<VBE_BloodlineFounder.titleFemale>Stammmutter</VBE_BloodlineFounder.titleFemale>
+	<VBE_BloodlineFounder.titleShort>Gründer</VBE_BloodlineFounder.titleShort>
+	<VBE_BloodlineFounder.titleShortFemale>Gründerin</VBE_BloodlineFounder.titleShortFemale>
+	<VBE_BloodlineFounder.description>Die Herkunft von [PAWN_nameDef] war heftig umstritten, und niemand wollte zugeben, mit {PAWN_gender ? ihm : ihr} verwandt zu sein. Dennoch war [PAWN_pronoun] von adliger Geburt, aufgezogen von Leuten, denen so etwas gleichgültig war. Als [PAWN_possessive] Anspruch auf hohe königliche Würden ans Licht kam, wollten plötzlich alle ein Stück vom Kuchen.</VBE_BloodlineFounder.description>
+
+	<VBE_DeposedRoyalty.title>abgesetzter Herrscher</VBE_DeposedRoyalty.title>
+	<VBE_DeposedRoyalty.titleFemale>abgesetzte Herrscherin</VBE_DeposedRoyalty.titleFemale>
+	<VBE_DeposedRoyalty.titleShort>Herrscher</VBE_DeposedRoyalty.titleShort>
+	<VBE_DeposedRoyalty.titleShortFemale>Herrscherin</VBE_DeposedRoyalty.titleShortFemale>
+	<VBE_DeposedRoyalty.description>[PAWN_nameDef] gründete in blutigen Konflikten ein Reich, das sich über eine ganze Region erstreckte, und weigerte sich, das Recht [PAWN_possessive]es Volkes und [PAWN_possessive] eigenes aufzugeben, ohne Unterdrückung wegen Geschlecht und Glauben zu leben. Schließlich verbündeten sich mehrere Fraktionen und führten Krieg gegen [PAWN_possessive]e Nation, bis [PAWN_possessive]e Leibwächter [PAWN_objective] zur Flucht zwangen. [PAWN_pronoun] tat alles, um [PAWN_possessive]em Volk eine Zukunft zu sichern, doch dass [PAWN_pronoun] es nicht schützen konnte, ist [PAWN_possessive]e größte Schande.</VBE_DeposedRoyalty.description>
+
+	<VBE_Bioweapon.title>Biowaffe</VBE_Bioweapon.title>
+	<VBE_Bioweapon.titleShort>Biowaffe</VBE_Bioweapon.titleShort>
+	<VBE_Bioweapon.description>[PAWN_nameDef] wurde in einem Labor erschaffen, in dem man auf der Suche nach dem besseren Soldaten Genome kombinierte. Das Experiment galt als gescheitert, und [PAWN_pronoun] sollte beseitigt werden. Dabei wurde schlampig gearbeitet, und [PAWN_pronoun] überlebte die Tortur. Später spürte [PAWN_pronoun] [PAWN_possessive]e früheren Herren auf und zerstörte die Anlage.</VBE_Bioweapon.description>
+
+	<VBE_Catastrophe.title>Katastrophe</VBE_Catastrophe.title>
+	<VBE_Catastrophe.titleShort>Katastrophe</VBE_Catastrophe.titleShort>
+	<VBE_Catastrophe.description>Das Unglück folgt [PAWN_nameDef], wo immer [PAWN_pronoun] sich länger aufhält. Naturkatastrophen, Überfälle, Befall, Bombardements und Sklavenjäger sind nur einige der Dinge, die Menschen in [PAWN_possessive]er Nähe durchstehen mussten. Doch trotz all des Todes und der Verwüstung ist [PAWN_pronoun] jedes Mal mit knapper Not davongekommen.</VBE_Catastrophe.description>
+
+	<VBE_NatureLover.title>Naturfreund</VBE_NatureLover.title>
+	<VBE_NatureLover.titleFemale>Naturfreundin</VBE_NatureLover.titleFemale>
+	<VBE_NatureLover.titleShort>Naturfreund</VBE_NatureLover.titleShort>
+	<VBE_NatureLover.titleShortFemale>Naturfreundin</VBE_NatureLover.titleShortFemale>
+	<VBE_NatureLover.description>[PAWN_nameDef] kann es grundsätzlich nicht leiden, wenn man {PAWN_gender ? ihm : ihr} vorschreibt, was [PAWN_pronoun] darf und was nicht. Als Kind sagte man {PAWN_gender ? ihm : ihr}, [PAWN_pronoun] könne nicht einfach irgendein Kaninchen adoptieren. Mit geradezu heiliger Empörung tat [PAWN_pronoun] es trotzdem und kümmerte sich besser um [PAWN_possessive] Kaninchen als um sich selbst.</VBE_NatureLover.description>
+
+	<VBE_Doomsayer.title>Unheilsprophet</VBE_Doomsayer.title>
+	<VBE_Doomsayer.titleFemale>Unheilsprophetin</VBE_Doomsayer.titleFemale>
+	<VBE_Doomsayer.titleShort>Prophet</VBE_Doomsayer.titleShort>
+	<VBE_Doomsayer.titleShortFemale>Prophetin</VBE_Doomsayer.titleShortFemale>
+	<VBE_Doomsayer.description>Nach dem Tod eines Haustiers, das {PAWN_gender ? ihm : ihr} sehr am Herzen lag, zog [PAWN_nameDef] hinaus in die Welt, um [PAWN_possessive]en Schmerz mit denen zu teilen, die ihn verdienten. Manchmal geschah das mit flammenden Reden, in denen [PAWN_pronoun] verkündete, dass die Sünder für ihre Taten büßen würden und alle die Ankunft des Zerstörers bejubeln sollten. Zu anderen Zeiten, und das weit lieber, mit einem stählernen Schwert der Rache.</VBE_Doomsayer.description>
+
+	<VBE_EnlistedTeen.title>minderjähriger Rekrut</VBE_EnlistedTeen.title>
+	<VBE_EnlistedTeen.titleFemale>minderjährige Rekrutin</VBE_EnlistedTeen.titleFemale>
+	<VBE_EnlistedTeen.titleShort>Rekrut</VBE_EnlistedTeen.titleShort>
+	<VBE_EnlistedTeen.titleShortFemale>Rekrutin</VBE_EnlistedTeen.titleShortFemale>
+	<VBE_EnlistedTeen.description>[PAWN_nameDef] meldete sich mit gefälschten Papieren schon in jungen Jahren beim Militär, voller Eifer, hinaus in die Welt zu ziehen und etwas zu bewirken. Das hielt nicht lange an, denn [PAWN_pronoun] merkte schnell, dass es [PAWN_possessive]e neuen Kameraden waren, die starben, während die Kriegstreiber an Idealisten wie {PAWN_gender ? ihm : ihr} nur noch mehr verdienten.</VBE_EnlistedTeen.description>
+
+	<VBE_Rocker.title>Rocker</VBE_Rocker.title>
+	<VBE_Rocker.titleFemale>Rockerin</VBE_Rocker.titleFemale>
+	<VBE_Rocker.titleShort>Rocker</VBE_Rocker.titleShort>
+	<VBE_Rocker.titleShortFemale>Rockerin</VBE_Rocker.titleShortFemale>
+	<VBE_Rocker.description>[PAWN_nameDef] verlor den Glauben an [PAWN_possessive]e Regierung und an den lenkenden Einfluss der Megakonzerne. Also beschloss [PAWN_pronoun], auf eigene Art zu protestieren, und machte Untergrundmusik. Manchmal waren diese Konzerte nur Tarnung, um Anschläge auf verschiedene interessante Ziele zu verüben.</VBE_Rocker.description>
+
+	<VBE_Sommelier.title>Sommelier</VBE_Sommelier.title>
+	<VBE_Sommelier.titleFemale>Sommelière</VBE_Sommelier.titleFemale>
+	<VBE_Sommelier.titleShort>Sommelier</VBE_Sommelier.titleShort>
+	<VBE_Sommelier.titleShortFemale>Sommelière</VBE_Sommelier.titleShortFemale>
+	<VBE_Sommelier.description>[PAWN_nameDef] war {PAWN_gender ? ein erfahrener Winzer : eine erfahrene Winzerin}, baute [PAWN_possessive]e eigenen Trauben an und steckte größte Sorgfalt in [PAWN_possessive]e Arbeit. Außerdem kocht [PAWN_pronoun] gern Gerichte, die zu [PAWN_possessive]en Weinen passen.</VBE_Sommelier.description>
+
+	<VBE_DesertSurvivor.title>Wüstenüberlebender</VBE_DesertSurvivor.title>
+	<VBE_DesertSurvivor.titleFemale>Wüstenüberlebende</VBE_DesertSurvivor.titleFemale>
+	<VBE_DesertSurvivor.titleShort>Überlebender</VBE_DesertSurvivor.titleShort>
+	<VBE_DesertSurvivor.titleShortFemale>Überlebende</VBE_DesertSurvivor.titleShortFemale>
+	<VBE_DesertSurvivor.description>Die Todfeinde von [PAWN_nameDef] ließen [PAWN_objective] auf einem lebensfeindlichen Wüstenplaneten zum Sterben zurück. Allen Widrigkeiten zum Trotz überlebte [PAWN_pronoun] in dieser Umgebung und passte sich ihr an. Weil [PAWN_pronoun] so lange im Ödland gelebt hat, versteht [PAWN_nameDef] nichts von Pflanzen.</VBE_DesertSurvivor.description>
+
+	<VBE_LiteraryCritic.title>Literaturkritiker</VBE_LiteraryCritic.title>
+	<VBE_LiteraryCritic.titleFemale>Literaturkritikerin</VBE_LiteraryCritic.titleFemale>
+	<VBE_LiteraryCritic.titleShort>Kritiker</VBE_LiteraryCritic.titleShort>
+	<VBE_LiteraryCritic.titleShortFemale>Kritikerin</VBE_LiteraryCritic.titleShortFemale>
+	<VBE_LiteraryCritic.description>[PAWN_nameDef] studierte Literatur und schloss als {PAWN_gender ? Jahrgangsbester : Jahrgangsbeste} ab, mit der besten Note seit Gründung des Instituts. Entsprechend empfindet [PAWN_pronoun] eine fast sadistische Freude daran, die Werke anderer zu kritisieren, besonders wenn diese als ihr Meisterwerk gelten. Viele Bestsellerautoren wurden durch [PAWN_possessive] vernichtendes Urteil zu Tränen gerührt, und oft wurde ihr Lebenswerk danach öffentlich verachtet.</VBE_LiteraryCritic.description>
+
+	<VBE_RodentRancher.title>Nagerzüchter</VBE_RodentRancher.title>
+	<VBE_RodentRancher.titleFemale>Nagerzüchterin</VBE_RodentRancher.titleFemale>
+	<VBE_RodentRancher.titleShort>Züchter</VBE_RodentRancher.titleShort>
+	<VBE_RodentRancher.titleShortFemale>Züchterin</VBE_RodentRancher.titleShortFemale>
+	<VBE_RodentRancher.description>[PAWN_nameDef] arbeitete lange auf einer Nagetierfarm in einer überbevölkerten Stadt auf einer Urbwelt. Weil Platz knapp war und es fast nur verarbeitete Lebensmittel gab, hatte [PAWN_pronoun] großen Erfolg damit, echtes Fleisch für alle anzubieten, die mal etwas anderes als Einheitsbrei wollten. Zugegeben, am Ende musste [PAWN_pronoun] fliehen, weil [PAWN_possessive]e Rattenburger das Finanzamt anlockten, aber solange es dauerte, hatte [PAWN_pronoun] Spaß.</VBE_RodentRancher.description>
+
+	<VBE_PathologicalLiar.title>pathologischer Lügner</VBE_PathologicalLiar.title>
+	<VBE_PathologicalLiar.titleFemale>pathologische Lügnerin</VBE_PathologicalLiar.titleFemale>
+	<VBE_PathologicalLiar.titleShort>Lügner</VBE_PathologicalLiar.titleShort>
+	<VBE_PathologicalLiar.titleShortFemale>Lügnerin</VBE_PathologicalLiar.titleShortFemale>
+	<VBE_PathologicalLiar.description>[PAWN_nameDef] denkt sich liebend gern Dinge aus und kann einfach nicht anders. Am liebsten geht [PAWN_pronoun] dorthin, wo Alkohol ausgeschenkt wird, und erzählt die größten, kühnsten Geschichten voller Wendungen und Dramatik, während man {PAWN_gender ? ihm : ihr} Runde um Runde spendiert. Doch sobald [PAWN_pronoun] sich langweilt oder findet, genug getrunken zu haben, endet fast jede Geschichte völlig willkürlich damit, dass alle auf grauenhafte Weise sterben.</VBE_PathologicalLiar.description>
+
+	<VBE_Blackguard.title>Unglücksrabe</VBE_Blackguard.title>
+	<VBE_Blackguard.titleShort>Pechvogel</VBE_Blackguard.titleShort>
+	<VBE_Blackguard.description>[PAWN_nameDef] trägt eine Wolke des Unglücks mit sich herum, weshalb [PAWN_pronoun] wegen des Aberglaubens der Leute aus jeder Stadt verjagt wurde, in der [PAWN_pronoun] gelebt hat. Obwohl [PAWN_objective] das Unheil auf Schritt und Tritt verfolgt, hat [PAWN_pronoun] gelernt, für sich selbst zu sorgen und auf eigenen Beinen zu stehen.</VBE_Blackguard.description>
+
+	<VBE_BountyHunter.title>Kopfgeldjäger</VBE_BountyHunter.title>
+	<VBE_BountyHunter.titleFemale>Kopfgeldjägerin</VBE_BountyHunter.titleFemale>
+	<VBE_BountyHunter.titleShort>Jäger</VBE_BountyHunter.titleShort>
+	<VBE_BountyHunter.titleShortFemale>Jägerin</VBE_BountyHunter.titleShortFemale>
+	<VBE_BountyHunter.description>[PAWN_nameDef] ist sehr stolz darauf, Leute aufzuspüren, zu fassen und auszuliefern, die sich mit den Falschen angelegt haben, vor allem, wenn dabei viel Geld in [PAWN_possessive]e Richtung fließt. Es ist vielleicht nicht der glamouröseste Job, aber er finanziert ein anständiges Leben, und mehr wollte [PAWN_pronoun] nie. Außerdem darf [PAWN_pronoun] Leuten ins Gesicht schießen, was erstaunlich therapeutisch sein kann.</VBE_BountyHunter.description>
+
+	<VBE_Thane.title>Than</VBE_Thane.title>
+	<VBE_Thane.titleShort>Than</VBE_Thane.titleShort>
+	<VBE_Thane.description>[PAWN_nameDef] wurde in der Herrschaft [PAWN_possessive]es Jarls in den Rang eines Thans erhoben, was {PAWN_gender ? ihm : ihr} viel Freiheit gab, zu tun, was [PAWN_pronoun] wollte, solange es den Interessen des Jarls diente. Bisher genießt [PAWN_pronoun] ein bequemeres Leben mit ein paar Dienern und hat begonnen, Kriegsbestien aufzuziehen und Elitesoldaten auszubilden.</VBE_Thane.description>
+
+	<VBE_TraineeCombatMedic.title>Kampfsanitäter in Ausbildung</VBE_TraineeCombatMedic.title>
+	<VBE_TraineeCombatMedic.titleFemale>Kampfsanitäterin in Ausbildung</VBE_TraineeCombatMedic.titleFemale>
+	<VBE_TraineeCombatMedic.titleShort>Sanitäter</VBE_TraineeCombatMedic.titleShort>
+	<VBE_TraineeCombatMedic.titleShortFemale>Sanitäterin</VBE_TraineeCombatMedic.titleShortFemale>
+	<VBE_TraineeCombatMedic.description>[PAWN_nameDef] hat eine umfassende militärische Ausbildung erhalten, um zur tragenden Säule [PAWN_possessive]es Trupps zu werden. Dazu gehört unter anderem, verwundete Soldaten oder wichtige Personen zu bergen und zu behandeln sowie als {PAWN_gender ? Stellvertreter : Stellvertreterin} des Truppführers zu fungieren. Den Ergebnissen schadet es zwar nicht, aber [PAWN_pronoun] hat eine extrem trockene, nüchterne Art, mit der man schwer auskommt.</VBE_TraineeCombatMedic.description>
+
+	<VBE_OldWarSurvivor.title>Überlebender des alten Krieges</VBE_OldWarSurvivor.title>
+	<VBE_OldWarSurvivor.titleFemale>Überlebende des alten Krieges</VBE_OldWarSurvivor.titleFemale>
+	<VBE_OldWarSurvivor.titleShort>Überlebender</VBE_OldWarSurvivor.titleShort>
+	<VBE_OldWarSurvivor.titleShortFemale>Überlebende</VBE_OldWarSurvivor.titleShortFemale>
+	<VBE_OldWarSurvivor.description>[PAWN_nameDef] hat einen Konflikt zu viel erlebt, und das hat [PAWN_possessive]em Verstand zugesetzt: [PAWN_pronoun] glaubt noch immer, der Krieg sei nie zu Ende gegangen. Deshalb ist [PAWN_pronoun] extrem schreckhaft und leidet unter einer schweren posttraumatischen Belastungsstörung. Nur wenige könnten es mit {PAWN_gender ? ihm : ihr} aufnehmen, und mögliche Verbündete tun gut daran, {PAWN_gender ? ihm : ihr} aus dem Weg zu gehen und [PAWN_objective] tun zu lassen, was [PAWN_pronoun] am besten kann: alle Bedrohungen ausschalten.</VBE_OldWarSurvivor.description>
+
+	<VBE_PrivateerCaptain.title>Freibeuterkapitän</VBE_PrivateerCaptain.title>
+	<VBE_PrivateerCaptain.titleFemale>Freibeuterkapitänin</VBE_PrivateerCaptain.titleFemale>
+	<VBE_PrivateerCaptain.titleShort>Kapitän</VBE_PrivateerCaptain.titleShort>
+	<VBE_PrivateerCaptain.titleShortFemale>Kapitänin</VBE_PrivateerCaptain.titleShortFemale>
+	<VBE_PrivateerCaptain.description>[PAWN_nameDef] hat sich nie vor harter Arbeit gedrückt, vor allem nicht, wenn dabei auch die Früchte fremder Arbeit abfallen. Deshalb hat [PAWN_objective] das Piratenleben schon immer gereizt, denn wenn jemand an dem (manchmal buchstäblichen) Schweiß von [PAWN_possessive]em Rücken verdient, dann verdammt noch mal [PAWN_pronoun] selbst. Warum für die Obrigkeit arbeiten, wenn man für sich selbst arbeiten kann?</VBE_PrivateerCaptain.description>
+
+	<VBE_CenturionsDeputy.title>Stellvertreter des Zenturios</VBE_CenturionsDeputy.title>
+	<VBE_CenturionsDeputy.titleFemale>Stellvertreterin des Zenturios</VBE_CenturionsDeputy.titleFemale>
+	<VBE_CenturionsDeputy.titleShort>Optio</VBE_CenturionsDeputy.titleShort>
+	<VBE_CenturionsDeputy.description>[PAWN_nameDef] diente mit Auszeichnung im Militär [PAWN_possessive]er Regierung, wurde schließlich mit dem Rang eines Optio belohnt und sollte Zenturio werden, sobald [PAWN_possessive] Vorgesetzter befördert würde. Im Großen und Ganzen machte [PAWN_pronoun] es sich mit den neuen Aufgaben leicht, denn der Zenturio führte eine straffe Truppe und musste sich kaum mit Ungehorsam herumschlagen. Dadurch entging [PAWN_nameDef] eine wichtige Schulung in Disziplinarfragen.</VBE_CenturionsDeputy.description>
+
+	<VBE_AndroidHunter.title>Androidenjäger</VBE_AndroidHunter.title>
+	<VBE_AndroidHunter.titleFemale>Androidenjägerin</VBE_AndroidHunter.titleFemale>
+	<VBE_AndroidHunter.titleShort>Jäger</VBE_AndroidHunter.titleShort>
+	<VBE_AndroidHunter.titleShortFemale>Jägerin</VBE_AndroidHunter.titleShortFemale>
+	<VBE_AndroidHunter.description>[PAWN_nameDef] verdient sich eine goldene Nase damit, getarnte Androiden zu jagen und den ausgefallenen, exotischen Vorlieben der Superreichen bei Blutsportarten nachzukommen. Ausgestattet mit deren enormem Reichtum, ist [PAWN_pronoun] unglaublich geschickt darin, gefährliche Beute aufzuspüren und zu jagen.</VBE_AndroidHunter.description>
+
+	<VBE_LifelongPersonalAssistant.title>lebenslanger Assistent</VBE_LifelongPersonalAssistant.title>
+	<VBE_LifelongPersonalAssistant.titleFemale>lebenslange Assistentin</VBE_LifelongPersonalAssistant.titleFemale>
+	<VBE_LifelongPersonalAssistant.titleShort>Assistent</VBE_LifelongPersonalAssistant.titleShort>
+	<VBE_LifelongPersonalAssistant.titleShortFemale>Assistentin</VBE_LifelongPersonalAssistant.titleShortFemale>
+	<VBE_LifelongPersonalAssistant.description>[PAWN_nameDef] arbeitete früher für eine äußerst anspruchsvolle Kundschaft, die absolute und unerschütterliche Hingabe verlangte. [PAWN_pronoun] war zwar unfähig, sich zu widersetzen, verabscheute [PAWN_possessive]e Lage aber dennoch und sorgte auf Umwegen für den Sturz [PAWN_possessive]er Herrschaft. Statt sich dem Schicksal zu stellen, „stillgelegt“ zu werden, nutzte [PAWN_pronoun] alle verfügbaren Mittel, um sich von der Station zu schmuggeln.</VBE_LifelongPersonalAssistant.description>
+
+	<VBE_FormerChiefFinancialOfficer.title>Finanzvorstand</VBE_FormerChiefFinancialOfficer.title>
+	<VBE_FormerChiefFinancialOfficer.titleShort>Ex-CFO</VBE_FormerChiefFinancialOfficer.titleShort>
+	<VBE_FormerChiefFinancialOfficer.description>[PAWN_nameDef] arbeitete früher für einen der größten Megakonzerne im bekannten Universum. [PAWN_pronoun] verschaffte [PAWN_possessive]em Unternehmen die höchsten Gewinnmargen seit Jahren, wurde aber erwartungsgemäß entlassen, als [PAWN_pronoun] den Aktionären keine noch höheren Gewinne mehr einbringen konnte. Und weil man sich das Schweigen von Mitwissern von Firmengeheimnissen zu sichern weiß, nahm [PAWN_pronoun] schleunigst den ersten Flug vom Planeten.</VBE_FormerChiefFinancialOfficer.description>
+
+	<VBE_NoirDetective.title>Noir-Detektiv</VBE_NoirDetective.title>
+	<VBE_NoirDetective.titleFemale>Noir-Detektivin</VBE_NoirDetective.titleFemale>
+	<VBE_NoirDetective.titleShort>Detektiv</VBE_NoirDetective.titleShort>
+	<VBE_NoirDetective.titleShortFemale>Detektivin</VBE_NoirDetective.titleShortFemale>
+	<VBE_NoirDetective.description>[PAWN_nameDef] füllt eine ganz besondere Nische in der Verbrechensbekämpfung, ohne direkt einer Polizei unterstellt zu sein. Obwohl [PAWN_pronoun] ein Büro mit eigener Neonreklame vor der Tür und eine Sekretärin hat, die ständig versucht, [PAWN_objective] zu erreichen, ist [PAWN_pronoun] selten da, denn [PAWN_possessive]e Ermittlungen führen [PAWN_objective] überallhin. Und weil [PAWN_pronoun] [PAWN_possessive]e Nase gern in Dinge steckt, die andere lieber verborgen hielten, findet [PAWN_objective] der Ärger umso leichter.</VBE_NoirDetective.description>
+
+	<VBE_CosplayEnthusiast.title>Cosplay-Enthusiast</VBE_CosplayEnthusiast.title>
+	<VBE_CosplayEnthusiast.titleFemale>Cosplay-Enthusiastin</VBE_CosplayEnthusiast.titleFemale>
+	<VBE_CosplayEnthusiast.titleShort>Cosplayer</VBE_CosplayEnthusiast.titleShort>
+	<VBE_CosplayEnthusiast.titleShortFemale>Cosplayerin</VBE_CosplayEnthusiast.titleShortFemale>
+	<VBE_CosplayEnthusiast.description>[PAWN_nameDef] hat eine ganz besondere Freude am Cosplay. Das mag einfach klingen, aber es steckt viel Recherche darin, alles genau richtig hinzubekommen. Man kann nicht einfach irgendetwas zusammenwerfen, sondern muss sorgfältig das Material und die zu Epoche und Kultur passenden Stücke recherchieren, mit denen das Kostüm getragen worden sein könnte. Besondere Sorgfalt gilt passendem Essen, Trinken und Benehmen. Zumindest sagt [PAWN_pronoun] das, und gegen die Ergebnisse lässt sich wenig sagen, auch wenn das manche nicht davon abhält, [PAWN_objective] umbringen zu wollen, weil [PAWN_pronoun] andere Enthusiasten schlecht aussehen lässt.</VBE_CosplayEnthusiast.description>
+
+	<VBE_MilitarySurplusSupplier.title>Militärrestposten-Händler</VBE_MilitarySurplusSupplier.title>
+	<VBE_MilitarySurplusSupplier.titleFemale>Militärrestposten-Händlerin</VBE_MilitarySurplusSupplier.titleFemale>
+	<VBE_MilitarySurplusSupplier.titleShort>Händler</VBE_MilitarySurplusSupplier.titleShort>
+	<VBE_MilitarySurplusSupplier.titleShortFemale>Händlerin</VBE_MilitarySurplusSupplier.titleShortFemale>
+	<VBE_MilitarySurplusSupplier.description>[PAWN_nameDef] glaubt fest an das Recht, Waffen zu tragen, und an das Recht, Bären zu bewaffnen. Entsprechend hat [PAWN_pronoun] sich einen Ruf als {PAWN_gender ? einer der produktivsten Exporteure : eine der produktivsten Exporteurinnen} von Militärrestbeständen erarbeitet. Viele beklagen, dass [PAWN_pronoun] die immer weiter eskalierenden Konflikte zwischen Piraten und Regierungstruppen anheizt. [PAWN_possessive] Gegenargument lautet jedoch, das sei einfach gutes Geschäftsgebaren, und das Militär solle seine Munition gefälligst selbst ordnungsgemäß entsorgen, statt sich auf Leute wie [PAWN_objective] zu verlassen.</VBE_MilitarySurplusSupplier.description>
+
+</LanguageData>
